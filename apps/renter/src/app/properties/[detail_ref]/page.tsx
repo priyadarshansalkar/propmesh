@@ -1,14 +1,55 @@
-import Link from "next/link";
+﻿import Link from "next/link";
+import { ArrowLeft, Bath, BedDouble, CalendarDays, Car, Check, MapPin, Maximize } from "lucide-react";
+import { notFound } from "next/navigation";
+import { formatNumber, furnishingLabels, readRentalFilters, rentals, rentalSearchParams, type RentalQuery } from "../../../lib/rentals";
+import { NearbyMap } from "../../area-map";
+import { SaveRental, ShareRental } from "../../rental-actions";
+import { RentalGallery } from "../../rental-gallery";
 
-const details: Record<string, { title: string; area: string; rent: number; beds: number; summary: string }> = {
-  listing_412: { title: "1-bedroom in Bangsar", area: "Bangsar", rent: 1350, beds: 1, summary: "Residential lane off a main road. Cafes and restaurants are about 400 m away." },
-  listing_388: { title: "1-bedroom in Bangsar", area: "Bangsar", rent: 1450, beds: 1, summary: "Close to the main road and shops." },
-  listing_95: { title: "1-bedroom in Bangsar", area: "Bangsar", rent: 1500, beds: 1, summary: "Synthetic sample listing for local development." },
-};
-
-export default async function PropertyPage({ params }: { params: Promise<{ detail_ref: string }> }) {
+export default async function PropertyPage({ params, searchParams }: {
+  params: Promise<{ detail_ref: string }>;
+  searchParams: Promise<RentalQuery>;
+}) {
   const { detail_ref } = await params;
-  const detail = details[detail_ref];
-  if (!detail) return <main className="mx-auto max-w-3xl px-5 py-16"><h1 className="text-2xl font-semibold">Listing unavailable</h1><Link className="mt-4 inline-block text-primary" href="/">Back to listings</Link></main>;
-  return <main className="mx-auto max-w-3xl px-5 py-10"><Link className="text-sm text-primary" href="/">← All listings</Link><div className="mt-6 rounded-xl bg-white p-6 shadow-sm"><div className="mb-6 h-56 rounded-lg bg-slate-100" /><h1 className="text-3xl font-semibold">{detail.title}</h1><p className="mt-2 text-slate-600">{detail.area} · {detail.beds} bedroom</p><p className="mt-6 text-2xl font-semibold">RM {detail.rent.toLocaleString()} <span className="text-base font-normal text-slate-500">/ month</span></p><p className="mt-6 leading-7 text-slate-700">{detail.summary}</p><button className="mt-8 min-h-11 rounded-md bg-primary px-5 font-medium text-white">Express interest</button></div></main>;
+  const detail = rentals.find((listing) => listing.detail_ref === detail_ref);
+  if (!detail) notFound();
+  const search = rentalSearchParams(readRentalFilters(await searchParams));
+  const similar = rentals.filter((listing) => listing.detail_ref !== detail_ref && (listing.area === detail.area || listing.property_type === detail.property_type)).slice(0, 3);
+  const moveIn = new Intl.DateTimeFormat("en-MY", { dateStyle: "medium", timeZone: "Asia/Kuala_Lumpur" }).format(new Date(detail.moveIn));
+  return (
+    <main className="rental-home market-detail">
+      <header className="market-header"><div className="rental-wrap"><Link className="rental-brand" href="/">PropMesh</Link><nav aria-label="Primary"><Link href={`/?${search}#rentals`}>Rentals</Link><Link href="/#neighbourhoods">Neighbourhoods</Link></nav></div></header>
+      <div className="rental-wrap market-detail-wrap">
+        <Link className="market-back" href={`/?${search}#rental-${detail_ref}`}><ArrowLeft size={18} aria-hidden="true" /> Back to results</Link>
+        <div className="market-detail-heading">
+          <div><p className="rental-kicker">Sample rental · {detail.property_type === "landed" ? "Landed home" : "Apartment"}</p><h1>{detail.title}</h1><p className="market-location"><MapPin size={17} aria-hidden="true" /> {detail.area}, Kuala Lumpur</p></div>
+          <div className="market-detail-actions"><ShareRental /><SaveRental reference={detail_ref} /></div>
+        </div>
+        <RentalGallery image={detail.image} />
+        <div className="market-detail-layout">
+          <div>
+            <section className="market-detail-section" aria-labelledby="overview"><h2 id="overview">Property overview</h2>
+              <ul className="market-overview">
+                <li><BedDouble aria-hidden="true" /> {detail.beds} bedrooms</li><li><Bath aria-hidden="true" /> {detail.baths} bathrooms</li>
+                <li><Maximize aria-hidden="true" /> {formatNumber(detail.sqft)} sq ft</li><li><Car aria-hidden="true" /> {detail.parking} parking spaces</li>
+              </ul>
+              <dl className="market-property-data"><div><dt>Furnishing</dt><dd>{furnishingLabels[detail.furnishing]}</dd></div><div><dt>Sample move-in date</dt><dd>{moveIn}</dd></div><div><dt>Listing reference</dt><dd>{detail_ref}</dd></div><div><dt>Pets</dt><dd>{detail.pets ? "Allowed" : "Not allowed"}</dd></div></dl>
+            </section>
+            <section className="market-detail-section" aria-labelledby="about"><h2 id="about">About this property</h2><p>{detail.summary}</p><details><summary>Rental terms</summary><p>Tenancy length, deposits, and upfront costs are unavailable for this sample.</p></details></section>
+            <section className="market-detail-section" aria-labelledby="amenities"><h2 id="amenities">Amenities</h2><ul className="market-overview">{detail.amenities.map((item) => <li key={item}><Check aria-hidden="true" /> {item}</li>)}</ul></section>
+            <NearbyMap area={detail.area} />
+            {similar.length > 0 && <section className="market-detail-section"><h2>Similar rentals</h2><div className="market-chips">{similar.map((item) => <Link key={item.detail_ref} href={`/properties/${item.detail_ref}?${search}`}>{item.title}</Link>)}</div></section>}
+          </div>
+          <aside className="market-contact" aria-label="Rent and contact">
+            <p className="market-card-price">RM {formatNumber(detail.rent)} <small>/ month</small></p>
+            <p className="market-location"><CalendarDays size={17} aria-hidden="true" /> Sample move-in {moveIn}</p>
+            <hr />
+            <h2>Agent contact</h2>
+            <p>Agent contact and viewing requests are unavailable for this sample rental.</p>
+            <Link className="market-outline" href={`/?area=${encodeURIComponent(detail.area)}#rentals`}>More rentals in {detail.area}</Link>
+          </aside>
+        </div>
+      </div>
+    </main>
+  );
 }
