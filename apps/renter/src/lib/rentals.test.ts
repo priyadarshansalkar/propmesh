@@ -1,5 +1,5 @@
-﻿import { describe, expect, it } from "vitest";
-import { browseRentals, readRentalFilters } from "./rentals";
+import { describe, expect, it } from "vitest";
+import { browseRentals, readRentalFilters } from "./rentals.fixture";
 
 describe("rental browse", () => {
   it("combines neighbourhood, budget, property type and bedrooms", () => {

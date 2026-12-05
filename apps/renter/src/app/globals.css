@@ -77,7 +77,7 @@
 .market-location, .market-card-specs li { display: flex; align-items: center; gap: .38rem; }
 .market-card-specs { display: flex; flex-wrap: wrap; gap: .4rem .75rem; border-top: 1px solid var(--line); margin-top: .7rem; padding-top: .7rem; }
 .market-card-furnishing { margin-top: .55rem; }
-.market-grid-list .market-card-link { display: grid; grid-template-columns: minmax(175px, 33%) 1fr; }
+.market-grid-list .market-card-link { display: block; }
 .market-grid-list .market-card-copy { padding-right: 3.5rem; align-self: center; }
 .market-grid-list .market-card-image { aspect-ratio: auto; }
 .market-split { display: grid; grid-template-columns: 1.35fr 1fr; gap: 1.25rem; align-items: start; }
@@ -159,9 +159,7 @@
 }
 @media (max-width: 510px) {
   .market-grid-grid { grid-template-columns: 1fr; }
-  .market-grid-list .market-card-link { grid-template-columns: minmax(96px, 34%) 1fr; }
   .market-grid-list .market-card-copy { padding: .65rem; }
-  .market-grid-list .market-card > button { top: auto; bottom: .5rem; left: .5rem; right: auto; }
   .market-areas { grid-template-columns: 1fr; }
 }
 @media (prefers-reduced-motion: reduce) {

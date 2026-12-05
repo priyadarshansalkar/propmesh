@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import { useRouter } from "next/navigation";
 import { ArrowUpRight, MessageCircle } from "lucide-react";
@@ -16,11 +16,10 @@ export function SearchHelp({ areas, initialFilters }: { areas: string[]; initial
     const area = areas.find((name) => text.includes(name.toLowerCase()));
     const budget = Number(text.match(/\brm\s*([\d,]+)\b/)?.[1].replaceAll(",", ""));
     const beds = Number(text.match(/\b(\d+)\s*[- ]?\s*bed(?:room)?s?\b/)?.[1]);
-    const type = text.match(/\b(apartment|landed)\b/)?.[1];
     const hasBudget = Number.isInteger(budget) && budget > 0 && budget <= 100000;
     const hasBeds = Number.isInteger(beds) && beds >= 0 && beds <= 20;
 
-    if (!area && !hasBudget && !hasBeds && !type) {
+    if (!area && !hasBudget && !hasBeds) {
       setReply("Try a neighbourhood, an RM budget, or a bedroom count. For example, Bangsar under RM 1,500 with 1 bedroom.");
       return;
     }
@@ -30,7 +29,6 @@ export function SearchHelp({ areas, initialFilters }: { areas: string[]; initial
       area: area ?? initialFilters.area,
       budget: hasBudget ? budget : initialFilters.budget_max,
       beds: hasBeds ? beds : initialFilters.bedrooms,
-      type: type ?? initialFilters.property_type,
     };
     for (const [key, value] of Object.entries(filters)) {
       if (value !== null) query.set(key, String(value));
