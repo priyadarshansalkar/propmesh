@@ -1,8 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { ArrowLeft, BedDouble, MapPin } from "lucide-react";
-import { formatNumber, readRentalFilters, rentalPhotoSource, rentalSearchParams, type RentalQuery } from "../../_lib/rentals";
+import { ArrowLeft, BedDouble, MapPin, MessageCircle } from "lucide-react";
+import { formatNumber, readRentalFilters, rentalPhotoSources, rentalSearchParams, type RentalQuery } from "../../_lib/rentals";
 import { useRenterCatalog } from "../../_lib/renter-catalog";
 import { SaveRental, ShareRental } from "../../rental-actions";
 import { RentalGallery } from "../../rental-gallery";
@@ -10,9 +10,8 @@ import { RentalGallery } from "../../rental-gallery";
 export function RentalDetail({ detailRef, query }: { detailRef: string; query: RentalQuery }) {
   const result = useRenterCatalog("renterDetail", `/api/renter/properties/${encodeURIComponent(detailRef)}`);
   const photos = result.kind === "ready"
-    ? result.data.card.photo_refs.map((ref) => rentalPhotoSource(result.data.card.detail_ref, ref)).filter((src) => src !== null)
+    ? rentalPhotoSources(result.data.card.detail_ref, result.data.card.photo_refs)
     : [];
-  const cover = photos[0];
   const search = rentalSearchParams(readRentalFilters(query, typeof query.area === "string" ? [query.area.trim()] : []));
   return (
     <main className="rental-home market-detail">
@@ -29,18 +28,20 @@ export function RentalDetail({ detailRef, query }: { detailRef: string; query: R
               </div>
               <div className="market-detail-actions"><ShareRental /><SaveRental reference={detailRef} /></div>
             </div>
-            {cover && <RentalGallery cover={cover} photos={photos} />}
+            <RentalGallery photos={photos} />
             <div className="market-detail-layout">
               <div>
                 <section className="market-detail-section" aria-labelledby="overview">
                   <h2 id="overview">Property overview</h2>
                   <p><BedDouble aria-hidden="true" /> {result.data.card.beds} bedrooms</p>
-                  {!cover && <p>No property photos available.</p>}
                 </section>
                 {result.data.description && <section className="market-detail-section" aria-labelledby="about"><h2 id="about">About this property</h2><p>{result.data.description}</p></section>}
               </div>
               <aside className="market-contact" aria-label="Monthly rent">
                 <p className="market-card-price">RM {formatNumber(result.data.card.rent)} <small>/ month</small></p>
+                <a className="market-outline market-primary w-full" href="https://wa.me/15556411265" target="_blank" rel="noopener noreferrer">
+                  <MessageCircle size={18} aria-hidden="true" /> Contact agent on WhatsApp
+                </a>
                 <Link className="market-outline" href={`/?area=${encodeURIComponent(result.data.card.area)}#rentals`}>More rentals in {result.data.card.area}</Link>
               </aside>
             </div>
