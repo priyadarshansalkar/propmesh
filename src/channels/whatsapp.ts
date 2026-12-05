@@ -37,6 +37,7 @@ export interface WhatsAppOutboxPort {
   markSent(idempotencyKey: string, providerMessageId: string): Promise<void>;
   markDeferred(idempotencyKey: string): Promise<void>;
   markFailed(idempotencyKey: string, errorCode: string): Promise<void>;
+  listPending?(limit?: number): Promise<readonly WhatsAppOutboxRecord[]>;
 }
 
 export type WhatsAppProcessor = (message: InboundWhatsAppMessage) => Promise<void>;
