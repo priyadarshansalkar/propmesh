@@ -1,0 +1,30 @@
+{
+  "draft": true,
+  "classifier": [],
+  "renter": [
+    "update_filters",
+    "search_listings",
+    "get_listing_details",
+    "distance_to",
+    "propose_viewing_intent",
+    "propose_alert_intent",
+    "handoff_to_human"
+  ],
+  "owner": [
+    "update_listing_draft",
+    "get_missing_fields",
+    "submit_draft_for_review"
+  ],
+  "viewing": [
+    "get_viewing_status",
+    "propose_viewing_slot"
+  ],
+  "forbidden": [
+    "approve_share",
+    "publish_listing",
+    "send_whatsapp",
+    "arbitrary_query",
+    "execute_code"
+  ],
+  "note": "Names provisional F02; every tool strict schema, actor/revision scoped, no model-granted permission; proposal != effect."
+}

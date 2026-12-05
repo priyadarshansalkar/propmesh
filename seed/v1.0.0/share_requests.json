@@ -1,0 +1,110 @@
+[
+  {
+    "_id": "sh_demo_01",
+    "renter_broker_id": "brk_07",
+    "listing_broker_id": "brk_12",
+    "listing_id": 901,
+    "request_id": "r_demo_01",
+    "session_id": null,
+    "revision": 1,
+    "approvals": {
+      "renter_broker": false,
+      "listing_broker": false
+    },
+    "status": "pending",
+    "expires_at": "2026-12-05T00:30:00Z",
+    "created_at": "2026-12-05T00:00:00Z",
+    "synthetic": true,
+    "historical_only": true
+  },
+  {
+    "_id": "sh_demo_02",
+    "renter_broker_id": "brk_07",
+    "listing_broker_id": "brk_12",
+    "listing_id": 902,
+    "request_id": "r_demo_02",
+    "session_id": null,
+    "revision": 1,
+    "approvals": {
+      "renter_broker": true,
+      "listing_broker": true
+    },
+    "status": "approved",
+    "expires_at": "2026-12-05T00:30:00Z",
+    "created_at": "2026-12-05T00:00:00Z",
+    "synthetic": true,
+    "historical_only": true
+  },
+  {
+    "_id": "sh_demo_03",
+    "renter_broker_id": "brk_07",
+    "listing_broker_id": "brk_12",
+    "listing_id": 903,
+    "request_id": "r_demo_03",
+    "session_id": null,
+    "revision": 1,
+    "approvals": {
+      "renter_broker": false,
+      "listing_broker": false
+    },
+    "status": "declined",
+    "expires_at": "2026-12-05T00:30:00Z",
+    "created_at": "2026-12-05T00:00:00Z",
+    "synthetic": true,
+    "historical_only": true
+  },
+  {
+    "_id": "sh_demo_04",
+    "renter_broker_id": "brk_07",
+    "listing_broker_id": "brk_12",
+    "listing_id": 904,
+    "request_id": "r_demo_04",
+    "session_id": null,
+    "revision": 1,
+    "approvals": {
+      "renter_broker": false,
+      "listing_broker": false
+    },
+    "status": "expired",
+    "expires_at": "2026-12-04T23:30:00Z",
+    "created_at": "2026-12-05T00:00:00Z",
+    "synthetic": true,
+    "historical_only": true
+  },
+  {
+    "_id": "sh_demo_05",
+    "renter_broker_id": "brk_07",
+    "listing_broker_id": "brk_15",
+    "listing_id": 1203,
+    "request_id": "r_demo_05",
+    "session_id": null,
+    "revision": 1,
+    "approvals": {
+      "renter_broker": false,
+      "listing_broker": false
+    },
+    "status": "pending",
+    "expires_at": "2026-12-05T00:30:00Z",
+    "created_at": "2026-12-05T00:00:00Z",
+    "synthetic": true,
+    "historical_only": true
+  },
+  {
+    "_id": "sh_demo_06",
+    "renter_broker_id": "brk_07",
+    "listing_broker_id": "brk_12",
+    "listing_id": 1204,
+    "request_id": "r_demo_06",
+    "session_id": null,
+    "revision": 1,
+    "approvals": {
+      "renter_broker": true,
+      "listing_broker": true
+    },
+    "status": "approved",
+    "expires_at": "2026-12-05T00:30:00Z",
+    "created_at": "2026-12-05T00:00:00Z",
+    "synthetic": true,
+    "historical_only": true
+  }
+]

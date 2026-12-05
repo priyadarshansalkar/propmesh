@@ -1,0 +1,848 @@
+{
+  "version": "1.0.0",
+  "synthetic": true,
+  "target_count": 64,
+  "listings": [
+    {
+      "listing_id": 412,
+      "area": "Bangsar",
+      "bedrooms": 1,
+      "furnishing": "partly",
+      "slots": [
+        {
+          "slot": "cover",
+          "scene": "living room",
+          "alt": "Synthetic living room illustration",
+          "path": "images/412/cover.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Bangsar, 1 bedrooms, partly furnished, living room, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        },
+        {
+          "slot": "secondary",
+          "scene": "bedroom",
+          "alt": "Synthetic bedroom illustration",
+          "path": "images/412/secondary.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Bangsar, 1 bedrooms, partly furnished, bedroom, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        }
+      ]
+    },
+    {
+      "listing_id": 388,
+      "area": "Bangsar",
+      "bedrooms": 1,
+      "furnishing": "fully",
+      "slots": [
+        {
+          "slot": "cover",
+          "scene": "living room",
+          "alt": "Synthetic living room illustration",
+          "path": "images/388/cover.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Bangsar, 1 bedrooms, fully furnished, living room, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        },
+        {
+          "slot": "secondary",
+          "scene": "bedroom",
+          "alt": "Synthetic bedroom illustration",
+          "path": "images/388/secondary.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Bangsar, 1 bedrooms, fully furnished, bedroom, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        }
+      ]
+    },
+    {
+      "listing_id": 95,
+      "area": "Bangsar",
+      "bedrooms": 1,
+      "furnishing": "unfurnished",
+      "slots": [
+        {
+          "slot": "cover",
+          "scene": "living room",
+          "alt": "Synthetic living room illustration",
+          "path": "images/95/cover.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Bangsar, 1 bedrooms, unfurnished furnished, living room, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        },
+        {
+          "slot": "secondary",
+          "scene": "bedroom",
+          "alt": "Synthetic bedroom illustration",
+          "path": "images/95/secondary.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Bangsar, 1 bedrooms, unfurnished furnished, bedroom, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        }
+      ]
+    },
+    {
+      "listing_id": 517,
+      "area": "Bangsar",
+      "bedrooms": 2,
+      "furnishing": "partly",
+      "slots": [
+        {
+          "slot": "cover",
+          "scene": "living room",
+          "alt": "Synthetic living room illustration",
+          "path": "images/517/cover.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Bangsar, 2 bedrooms, partly furnished, living room, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        },
+        {
+          "slot": "secondary",
+          "scene": "bedroom",
+          "alt": "Synthetic bedroom illustration",
+          "path": "images/517/secondary.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Bangsar, 2 bedrooms, partly furnished, bedroom, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        }
+      ]
+    },
+    {
+      "listing_id": 904,
+      "area": "Mont Kiara",
+      "bedrooms": 0,
+      "furnishing": "fully",
+      "slots": [
+        {
+          "slot": "cover",
+          "scene": "combined living/sleeping area",
+          "alt": "Synthetic combined living/sleeping area illustration",
+          "path": "images/904/cover.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Mont Kiara, 0 bedrooms, fully furnished, combined living/sleeping area, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        },
+        {
+          "slot": "secondary",
+          "scene": "kitchenette",
+          "alt": "Synthetic kitchenette illustration",
+          "path": "images/904/secondary.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Mont Kiara, 0 bedrooms, fully furnished, kitchenette, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        }
+      ]
+    },
+    {
+      "listing_id": 802,
+      "area": "Bangsar South",
+      "bedrooms": 2,
+      "furnishing": "partly",
+      "slots": [
+        {
+          "slot": "cover",
+          "scene": "living room",
+          "alt": "Synthetic living room illustration",
+          "path": "images/802/cover.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Bangsar South, 2 bedrooms, partly furnished, living room, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        },
+        {
+          "slot": "secondary",
+          "scene": "bedroom",
+          "alt": "Synthetic bedroom illustration",
+          "path": "images/802/secondary.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Bangsar South, 2 bedrooms, partly furnished, bedroom, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        }
+      ]
+    },
+    {
+      "listing_id": 801,
+      "area": "Bangsar South",
+      "bedrooms": 2,
+      "furnishing": "fully",
+      "slots": [
+        {
+          "slot": "cover",
+          "scene": "living room",
+          "alt": "Synthetic living room illustration",
+          "path": "images/801/cover.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Bangsar South, 2 bedrooms, fully furnished, living room, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        },
+        {
+          "slot": "secondary",
+          "scene": "bedroom",
+          "alt": "Synthetic bedroom illustration",
+          "path": "images/801/secondary.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Bangsar South, 2 bedrooms, fully furnished, bedroom, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        }
+      ]
+    },
+    {
+      "listing_id": 140,
+      "area": "Bangsar",
+      "bedrooms": 0,
+      "furnishing": "fully",
+      "slots": [
+        {
+          "slot": "cover",
+          "scene": "combined living/sleeping area",
+          "alt": "Synthetic combined living/sleeping area illustration",
+          "path": "images/140/cover.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Bangsar, 0 bedrooms, fully furnished, combined living/sleeping area, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        },
+        {
+          "slot": "secondary",
+          "scene": "kitchenette",
+          "alt": "Synthetic kitchenette illustration",
+          "path": "images/140/secondary.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Bangsar, 0 bedrooms, fully furnished, kitchenette, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        }
+      ]
+    },
+    {
+      "listing_id": 233,
+      "area": "Bangsar",
+      "bedrooms": 2,
+      "furnishing": "fully",
+      "slots": [
+        {
+          "slot": "cover",
+          "scene": "living room",
+          "alt": "Synthetic living room illustration",
+          "path": "images/233/cover.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Bangsar, 2 bedrooms, fully furnished, living room, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        },
+        {
+          "slot": "secondary",
+          "scene": "bedroom",
+          "alt": "Synthetic bedroom illustration",
+          "path": "images/233/secondary.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Bangsar, 2 bedrooms, fully furnished, bedroom, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        }
+      ]
+    },
+    {
+      "listing_id": 301,
+      "area": "Cheras",
+      "bedrooms": 3,
+      "furnishing": "unfurnished",
+      "slots": [
+        {
+          "slot": "cover",
+          "scene": "living room",
+          "alt": "Synthetic living room illustration",
+          "path": "images/301/cover.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Cheras, 3 bedrooms, unfurnished furnished, living room, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        },
+        {
+          "slot": "secondary",
+          "scene": "bedroom",
+          "alt": "Synthetic bedroom illustration",
+          "path": "images/301/secondary.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Cheras, 3 bedrooms, unfurnished furnished, bedroom, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        }
+      ]
+    },
+    {
+      "listing_id": 302,
+      "area": "Cheras",
+      "bedrooms": 2,
+      "furnishing": "partly",
+      "slots": [
+        {
+          "slot": "cover",
+          "scene": "living room",
+          "alt": "Synthetic living room illustration",
+          "path": "images/302/cover.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Cheras, 2 bedrooms, partly furnished, living room, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        },
+        {
+          "slot": "secondary",
+          "scene": "bedroom",
+          "alt": "Synthetic bedroom illustration",
+          "path": "images/302/secondary.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Cheras, 2 bedrooms, partly furnished, bedroom, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        }
+      ]
+    },
+    {
+      "listing_id": 303,
+      "area": "Cheras",
+      "bedrooms": 1,
+      "furnishing": "unfurnished",
+      "slots": [
+        {
+          "slot": "cover",
+          "scene": "living room",
+          "alt": "Synthetic living room illustration",
+          "path": "images/303/cover.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Cheras, 1 bedrooms, unfurnished furnished, living room, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        },
+        {
+          "slot": "secondary",
+          "scene": "bedroom",
+          "alt": "Synthetic bedroom illustration",
+          "path": "images/303/secondary.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Cheras, 1 bedrooms, unfurnished furnished, bedroom, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        }
+      ]
+    },
+    {
+      "listing_id": 355,
+      "area": "Bangsar",
+      "bedrooms": 1,
+      "furnishing": "fully",
+      "slots": [
+        {
+          "slot": "cover",
+          "scene": "living room",
+          "alt": "Synthetic living room illustration",
+          "path": "images/355/cover.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Bangsar, 1 bedrooms, fully furnished, living room, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        },
+        {
+          "slot": "secondary",
+          "scene": "bedroom",
+          "alt": "Synthetic bedroom illustration",
+          "path": "images/355/secondary.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Bangsar, 1 bedrooms, fully furnished, bedroom, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        }
+      ]
+    },
+    {
+      "listing_id": 501,
+      "area": "KLCC",
+      "bedrooms": 1,
+      "furnishing": "fully",
+      "slots": [
+        {
+          "slot": "cover",
+          "scene": "living room",
+          "alt": "Synthetic living room illustration",
+          "path": "images/501/cover.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, KLCC, 1 bedrooms, fully furnished, living room, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        },
+        {
+          "slot": "secondary",
+          "scene": "bedroom",
+          "alt": "Synthetic bedroom illustration",
+          "path": "images/501/secondary.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, KLCC, 1 bedrooms, fully furnished, bedroom, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        }
+      ]
+    },
+    {
+      "listing_id": 502,
+      "area": "KLCC",
+      "bedrooms": 2,
+      "furnishing": "fully",
+      "slots": [
+        {
+          "slot": "cover",
+          "scene": "living room",
+          "alt": "Synthetic living room illustration",
+          "path": "images/502/cover.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, KLCC, 2 bedrooms, fully furnished, living room, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        },
+        {
+          "slot": "secondary",
+          "scene": "bedroom",
+          "alt": "Synthetic bedroom illustration",
+          "path": "images/502/secondary.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, KLCC, 2 bedrooms, fully furnished, bedroom, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        }
+      ]
+    },
+    {
+      "listing_id": 621,
+      "area": "Bangsar",
+      "bedrooms": 1,
+      "furnishing": "partly",
+      "slots": [
+        {
+          "slot": "cover",
+          "scene": "living room",
+          "alt": "Synthetic living room illustration",
+          "path": "images/621/cover.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Bangsar, 1 bedrooms, partly furnished, living room, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        },
+        {
+          "slot": "secondary",
+          "scene": "bedroom",
+          "alt": "Synthetic bedroom illustration",
+          "path": "images/621/secondary.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Bangsar, 1 bedrooms, partly furnished, bedroom, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        }
+      ]
+    },
+    {
+      "listing_id": 702,
+      "area": "Bangsar",
+      "bedrooms": 3,
+      "furnishing": "unfurnished",
+      "slots": [
+        {
+          "slot": "cover",
+          "scene": "living room",
+          "alt": "Synthetic living room illustration",
+          "path": "images/702/cover.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Bangsar, 3 bedrooms, unfurnished furnished, living room, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        },
+        {
+          "slot": "secondary",
+          "scene": "bedroom",
+          "alt": "Synthetic bedroom illustration",
+          "path": "images/702/secondary.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Bangsar, 3 bedrooms, unfurnished furnished, bedroom, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        }
+      ]
+    },
+    {
+      "listing_id": 803,
+      "area": "Bangsar South",
+      "bedrooms": 1,
+      "furnishing": "fully",
+      "slots": [
+        {
+          "slot": "cover",
+          "scene": "living room",
+          "alt": "Synthetic living room illustration",
+          "path": "images/803/cover.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Bangsar South, 1 bedrooms, fully furnished, living room, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        },
+        {
+          "slot": "secondary",
+          "scene": "bedroom",
+          "alt": "Synthetic bedroom illustration",
+          "path": "images/803/secondary.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Bangsar South, 1 bedrooms, fully furnished, bedroom, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        }
+      ]
+    },
+    {
+      "listing_id": 804,
+      "area": "Bangsar South",
+      "bedrooms": 3,
+      "furnishing": "partly",
+      "slots": [
+        {
+          "slot": "cover",
+          "scene": "living room",
+          "alt": "Synthetic living room illustration",
+          "path": "images/804/cover.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Bangsar South, 3 bedrooms, partly furnished, living room, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        },
+        {
+          "slot": "secondary",
+          "scene": "bedroom",
+          "alt": "Synthetic bedroom illustration",
+          "path": "images/804/secondary.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Bangsar South, 3 bedrooms, partly furnished, bedroom, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        }
+      ]
+    },
+    {
+      "listing_id": 901,
+      "area": "Mont Kiara",
+      "bedrooms": 3,
+      "furnishing": "fully",
+      "slots": [
+        {
+          "slot": "cover",
+          "scene": "living room",
+          "alt": "Synthetic living room illustration",
+          "path": "images/901/cover.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Mont Kiara, 3 bedrooms, fully furnished, living room, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        },
+        {
+          "slot": "secondary",
+          "scene": "bedroom",
+          "alt": "Synthetic bedroom illustration",
+          "path": "images/901/secondary.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Mont Kiara, 3 bedrooms, fully furnished, bedroom, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        }
+      ]
+    },
+    {
+      "listing_id": 902,
+      "area": "Mont Kiara",
+      "bedrooms": 2,
+      "furnishing": "partly",
+      "slots": [
+        {
+          "slot": "cover",
+          "scene": "living room",
+          "alt": "Synthetic living room illustration",
+          "path": "images/902/cover.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Mont Kiara, 2 bedrooms, partly furnished, living room, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        },
+        {
+          "slot": "secondary",
+          "scene": "bedroom",
+          "alt": "Synthetic bedroom illustration",
+          "path": "images/902/secondary.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Mont Kiara, 2 bedrooms, partly furnished, bedroom, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        }
+      ]
+    },
+    {
+      "listing_id": 903,
+      "area": "Mont Kiara",
+      "bedrooms": 1,
+      "furnishing": "fully",
+      "slots": [
+        {
+          "slot": "cover",
+          "scene": "living room",
+          "alt": "Synthetic living room illustration",
+          "path": "images/903/cover.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Mont Kiara, 1 bedrooms, fully furnished, living room, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        },
+        {
+          "slot": "secondary",
+          "scene": "bedroom",
+          "alt": "Synthetic bedroom illustration",
+          "path": "images/903/secondary.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Mont Kiara, 1 bedrooms, fully furnished, bedroom, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        }
+      ]
+    },
+    {
+      "listing_id": 1101,
+      "area": "Titiwangsa",
+      "bedrooms": 1,
+      "furnishing": "partly",
+      "slots": [
+        {
+          "slot": "cover",
+          "scene": "living room",
+          "alt": "Synthetic living room illustration",
+          "path": "images/1101/cover.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Titiwangsa, 1 bedrooms, partly furnished, living room, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        },
+        {
+          "slot": "secondary",
+          "scene": "bedroom",
+          "alt": "Synthetic bedroom illustration",
+          "path": "images/1101/secondary.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Titiwangsa, 1 bedrooms, partly furnished, bedroom, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        }
+      ]
+    },
+    {
+      "listing_id": 1102,
+      "area": "Titiwangsa",
+      "bedrooms": 1,
+      "furnishing": "fully",
+      "slots": [
+        {
+          "slot": "cover",
+          "scene": "living room",
+          "alt": "Synthetic living room illustration",
+          "path": "images/1102/cover.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Titiwangsa, 1 bedrooms, fully furnished, living room, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        },
+        {
+          "slot": "secondary",
+          "scene": "bedroom",
+          "alt": "Synthetic bedroom illustration",
+          "path": "images/1102/secondary.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Titiwangsa, 1 bedrooms, fully furnished, bedroom, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        }
+      ]
+    },
+    {
+      "listing_id": 1103,
+      "area": "Titiwangsa",
+      "bedrooms": 2,
+      "furnishing": "partly",
+      "slots": [
+        {
+          "slot": "cover",
+          "scene": "living room",
+          "alt": "Synthetic living room illustration",
+          "path": "images/1103/cover.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Titiwangsa, 2 bedrooms, partly furnished, living room, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        },
+        {
+          "slot": "secondary",
+          "scene": "bedroom",
+          "alt": "Synthetic bedroom illustration",
+          "path": "images/1103/secondary.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Titiwangsa, 2 bedrooms, partly furnished, bedroom, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        }
+      ]
+    },
+    {
+      "listing_id": 1104,
+      "area": "Titiwangsa",
+      "bedrooms": 3,
+      "furnishing": "unfurnished",
+      "slots": [
+        {
+          "slot": "cover",
+          "scene": "living room",
+          "alt": "Synthetic living room illustration",
+          "path": "images/1104/cover.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Titiwangsa, 3 bedrooms, unfurnished furnished, living room, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        },
+        {
+          "slot": "secondary",
+          "scene": "bedroom",
+          "alt": "Synthetic bedroom illustration",
+          "path": "images/1104/secondary.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Titiwangsa, 3 bedrooms, unfurnished furnished, bedroom, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        }
+      ]
+    },
+    {
+      "listing_id": 1201,
+      "area": "Bangsar",
+      "bedrooms": 4,
+      "furnishing": "partly",
+      "slots": [
+        {
+          "slot": "cover",
+          "scene": "terrace home exterior",
+          "alt": "Synthetic landed exterior illustration",
+          "path": "images/1201/cover.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Bangsar, 4 bedrooms, partly furnished, terrace home exterior, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        },
+        {
+          "slot": "secondary",
+          "scene": "living room",
+          "alt": "Synthetic living room illustration",
+          "path": "images/1201/secondary.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Bangsar, 4 bedrooms, partly furnished, living room, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        }
+      ]
+    },
+    {
+      "listing_id": 1202,
+      "area": "Bangsar South",
+      "bedrooms": 4,
+      "furnishing": "partly",
+      "slots": [
+        {
+          "slot": "cover",
+          "scene": "terrace home exterior",
+          "alt": "Synthetic landed exterior illustration",
+          "path": "images/1202/cover.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Bangsar South, 4 bedrooms, partly furnished, terrace home exterior, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        },
+        {
+          "slot": "secondary",
+          "scene": "living room",
+          "alt": "Synthetic living room illustration",
+          "path": "images/1202/secondary.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Bangsar South, 4 bedrooms, partly furnished, living room, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        }
+      ]
+    },
+    {
+      "listing_id": 1203,
+      "area": "Cheras",
+      "bedrooms": 4,
+      "furnishing": "partly",
+      "slots": [
+        {
+          "slot": "cover",
+          "scene": "terrace home exterior",
+          "alt": "Synthetic landed exterior illustration",
+          "path": "images/1203/cover.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Cheras, 4 bedrooms, partly furnished, terrace home exterior, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        },
+        {
+          "slot": "secondary",
+          "scene": "living room",
+          "alt": "Synthetic living room illustration",
+          "path": "images/1203/secondary.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Cheras, 4 bedrooms, partly furnished, living room, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        }
+      ]
+    },
+    {
+      "listing_id": 1204,
+      "area": "Mont Kiara",
+      "bedrooms": 5,
+      "furnishing": "partly",
+      "slots": [
+        {
+          "slot": "cover",
+          "scene": "terrace home exterior",
+          "alt": "Synthetic landed exterior illustration",
+          "path": "images/1204/cover.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Mont Kiara, 5 bedrooms, partly furnished, terrace home exterior, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        },
+        {
+          "slot": "secondary",
+          "scene": "living room",
+          "alt": "Synthetic living room illustration",
+          "path": "images/1204/secondary.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Mont Kiara, 5 bedrooms, partly furnished, living room, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        }
+      ]
+    },
+    {
+      "listing_id": 1205,
+      "area": "Titiwangsa",
+      "bedrooms": 4,
+      "furnishing": "partly",
+      "slots": [
+        {
+          "slot": "cover",
+          "scene": "terrace home exterior",
+          "alt": "Synthetic landed exterior illustration",
+          "path": "images/1205/cover.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Titiwangsa, 4 bedrooms, partly furnished, terrace home exterior, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        },
+        {
+          "slot": "secondary",
+          "scene": "living room",
+          "alt": "Synthetic living room illustration",
+          "path": "images/1205/secondary.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, Titiwangsa, 4 bedrooms, partly furnished, living room, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        }
+      ]
+    },
+    {
+      "listing_id": 1206,
+      "area": "KLCC",
+      "bedrooms": 5,
+      "furnishing": "partly",
+      "slots": [
+        {
+          "slot": "cover",
+          "scene": "terrace home exterior",
+          "alt": "Synthetic landed exterior illustration",
+          "path": "images/1206/cover.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, KLCC, 5 bedrooms, partly furnished, terrace home exterior, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        },
+        {
+          "slot": "secondary",
+          "scene": "living room",
+          "alt": "Synthetic living room illustration",
+          "path": "images/1206/secondary.webp",
+          "sha256": null,
+          "status": "planned",
+          "prompt": "Fictional Kuala Lumpur residential rental, KLCC, 5 bedrooms, partly furnished, living room, realistic property marketing photo, no people, text or logos; synthetic illustration, not actual listing."
+        }
+      ]
+    }
+  ],
+  "priority_listing_ids": [
+    412,
+    388,
+    95,
+    517,
+    233,
+    901,
+    1201
+  ]
+}

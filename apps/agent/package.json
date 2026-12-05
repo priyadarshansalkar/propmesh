@@ -1,0 +1,27 @@
+{
+  "name": "@propmesh/agent",
+  "version": "0.3.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 5174",
+    "build": "next build",
+    "start": "next start -p 5174",
+    "typecheck": "next typegen && tsc --noEmit",
+    "test": "vitest run",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "@propmesh/contracts": "0.3.0",
+    "@propmesh/design-tokens": "0.3.0",
+    "@propmesh/ui": "0.3.0",
+    "lucide-react": "0.468.0",
+    "next": "16.5.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.1.18",
+    "tailwindcss": "4.1.18"
+  }
+}

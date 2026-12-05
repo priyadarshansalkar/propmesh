@@ -1,0 +1,29 @@
+[
+  {
+    "_id": "brk_07",
+    "name": "Bangsar Homes (sample)",
+    "languages": [
+      "en"
+    ],
+    "office_hours": "Mon-Sat 9:00-18:00",
+    "synthetic": true
+  },
+  {
+    "_id": "brk_12",
+    "name": "Titi Realty (sample partner)",
+    "languages": [
+      "en"
+    ],
+    "office_hours": "Mon-Fri 9:00-17:00",
+    "synthetic": true
+  },
+  {
+    "_id": "brk_15",
+    "name": "KL Residential Partners (sample)",
+    "languages": [
+      "en"
+    ],
+    "office_hours": "Mon-Fri 9:00-17:00",
+    "synthetic": true
+  }
+]

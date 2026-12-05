@@ -1,0 +1,45 @@
+# Local services for development (Podman or Docker).
+#   podman compose up -d        start
+#   podman compose ps           check
+#   podman compose down         stop (data kept in volumes)
+#   Do not use down -v for routine development: it deletes data.
+#
+# .env.local for this setup:
+#   UPSTASH_REDIS_REST_URL=http://localhost:8079
+#   UPSTASH_REDIS_REST_TOKEN=local_dev_token
+#   MONGODB_URI=mongodb://localhost:27017/propmesh_local
+
+services:
+  redis:
+    image: docker.io/library/redis:7
+    ports:
+      - "127.0.0.1:6379:6379"            # optional: lets you use redis-cli from the host
+    volumes:
+      - redis-data:/data
+
+  redis-http:
+    # Speaks the Upstash REST API and forwards to the local Redis,
+    # so the app uses the same @upstash/redis client as on Vercel.
+    image: docker.io/hiett/serverless-redis-http:latest
+    environment:
+      SRH_MODE: env
+      SRH_TOKEN: local_dev_token
+      SRH_CONNECTION_STRING: redis://redis:6379
+    ports:
+      - "127.0.0.1:8079:80"
+    depends_on:
+      - redis
+
+  mongo:
+    image: docker.io/library/mongo:8
+    ports:
+      - "127.0.0.1:27017:27017"
+    volumes:
+      - mongo-data:/data/db
+
+volumes:
+  redis-data:
+  mongo-data:
+
+# Mongo transactions require a replica set; use isolated Atlas for manual transaction tests
+# or configure a local replica set during F01/F03 with lead approval. Standalone local Mongo is not sufficient.

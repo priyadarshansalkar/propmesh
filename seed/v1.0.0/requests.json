@@ -1,0 +1,390 @@
+[
+  {
+    "_id": "r_demo_01",
+    "broker_id": "brk_07",
+    "contact_id": "c_demo_01",
+    "persona": "renter",
+    "status": "open",
+    "filters": {
+      "area": "Bangsar",
+      "budget_max": 1350,
+      "bedrooms": 1,
+      "property_type": "apartment"
+    },
+    "must_have": [],
+    "nice_to_have": [],
+    "lead_score": {
+      "value": 100,
+      "band": "hot",
+      "reasons": [
+        "started",
+        "area",
+        "budget",
+        "bedrooms",
+        "matches",
+        "detail",
+        "interest",
+        "viewing_request",
+        "verified"
+      ]
+    },
+    "shown": [],
+    "session_ids": [],
+    "revision": 1,
+    "opened_at": "2026-12-05T00:00:00Z",
+    "synthetic": true
+  },
+  {
+    "_id": "r_demo_02",
+    "broker_id": "brk_07",
+    "contact_id": "c_demo_02",
+    "persona": "renter",
+    "status": "open",
+    "filters": {
+      "area": "Bangsar",
+      "budget_max": 1450,
+      "bedrooms": 1,
+      "property_type": "apartment"
+    },
+    "must_have": [],
+    "nice_to_have": [],
+    "lead_score": {
+      "value": 100,
+      "band": "hot",
+      "reasons": [
+        "started",
+        "area",
+        "budget",
+        "bedrooms",
+        "matches",
+        "detail",
+        "interest",
+        "viewing_request",
+        "verified"
+      ]
+    },
+    "shown": [],
+    "session_ids": [],
+    "revision": 1,
+    "opened_at": "2026-12-05T00:00:00Z",
+    "synthetic": true
+  },
+  {
+    "_id": "r_demo_03",
+    "broker_id": "brk_07",
+    "contact_id": "c_demo_03",
+    "persona": "renter",
+    "status": "open",
+    "filters": {
+      "area": "Bangsar",
+      "budget_max": 1500,
+      "bedrooms": 1,
+      "property_type": "apartment"
+    },
+    "must_have": [],
+    "nice_to_have": [],
+    "lead_score": {
+      "value": 100,
+      "band": "hot",
+      "reasons": [
+        "started",
+        "area",
+        "budget",
+        "bedrooms",
+        "matches",
+        "detail",
+        "interest",
+        "viewing_request",
+        "verified"
+      ]
+    },
+    "shown": [],
+    "session_ids": [],
+    "revision": 1,
+    "opened_at": "2026-12-05T00:00:00Z",
+    "synthetic": true
+  },
+  {
+    "_id": "r_demo_04",
+    "broker_id": "brk_07",
+    "contact_id": "c_demo_04",
+    "persona": "renter",
+    "status": "open",
+    "filters": {
+      "area": "Bangsar",
+      "budget_max": 1800,
+      "bedrooms": 2,
+      "property_type": "apartment"
+    },
+    "must_have": [],
+    "nice_to_have": [],
+    "lead_score": {
+      "value": 100,
+      "band": "hot",
+      "reasons": [
+        "started",
+        "area",
+        "budget",
+        "bedrooms",
+        "matches",
+        "detail",
+        "interest",
+        "viewing_request",
+        "verified"
+      ]
+    },
+    "shown": [],
+    "session_ids": [],
+    "revision": 1,
+    "opened_at": "2026-12-05T00:00:00Z",
+    "synthetic": true
+  },
+  {
+    "_id": "r_demo_05",
+    "broker_id": "brk_07",
+    "contact_id": "c_demo_05",
+    "persona": "renter",
+    "status": "open",
+    "filters": {
+      "area": "Bangsar",
+      "budget_max": 2300,
+      "bedrooms": 2,
+      "property_type": "apartment"
+    },
+    "must_have": [],
+    "nice_to_have": [],
+    "lead_score": {
+      "value": 70,
+      "band": "warm",
+      "reasons": [
+        "started",
+        "area",
+        "budget",
+        "bedrooms",
+        "matches",
+        "detail",
+        "interest"
+      ]
+    },
+    "shown": [],
+    "session_ids": [],
+    "revision": 1,
+    "opened_at": "2026-12-05T00:00:00Z",
+    "synthetic": true
+  },
+  {
+    "_id": "r_demo_06",
+    "broker_id": "brk_07",
+    "contact_id": "c_demo_06",
+    "persona": "renter",
+    "status": "open",
+    "filters": {
+      "area": "Bangsar",
+      "budget_max": 1100,
+      "bedrooms": 0,
+      "property_type": "apartment"
+    },
+    "must_have": [],
+    "nice_to_have": [],
+    "lead_score": {
+      "value": 70,
+      "band": "warm",
+      "reasons": [
+        "started",
+        "area",
+        "budget",
+        "bedrooms",
+        "matches",
+        "detail",
+        "interest"
+      ]
+    },
+    "shown": [],
+    "session_ids": [],
+    "revision": 1,
+    "opened_at": "2026-12-05T00:00:00Z",
+    "synthetic": true
+  },
+  {
+    "_id": "r_demo_07",
+    "broker_id": "brk_07",
+    "contact_id": "c_demo_07",
+    "persona": "renter",
+    "status": "open",
+    "filters": {
+      "area": "Bangsar",
+      "budget_max": 1700,
+      "bedrooms": 1,
+      "property_type": "apartment"
+    },
+    "must_have": [],
+    "nice_to_have": [],
+    "lead_score": {
+      "value": 70,
+      "band": "warm",
+      "reasons": [
+        "started",
+        "area",
+        "budget",
+        "bedrooms",
+        "matches",
+        "detail",
+        "interest"
+      ]
+    },
+    "shown": [],
+    "session_ids": [],
+    "revision": 1,
+    "opened_at": "2026-12-05T00:00:00Z",
+    "synthetic": true
+  },
+  {
+    "_id": "r_demo_08",
+    "broker_id": "brk_07",
+    "contact_id": "c_demo_08",
+    "persona": "renter",
+    "status": "open",
+    "filters": {
+      "area": "Bangsar",
+      "budget_max": 2900,
+      "bedrooms": 3,
+      "property_type": "apartment"
+    },
+    "must_have": [],
+    "nice_to_have": [],
+    "lead_score": {
+      "value": 70,
+      "band": "warm",
+      "reasons": [
+        "started",
+        "area",
+        "budget",
+        "bedrooms",
+        "matches",
+        "detail",
+        "interest"
+      ]
+    },
+    "shown": [],
+    "session_ids": [],
+    "revision": 1,
+    "opened_at": "2026-12-05T00:00:00Z",
+    "synthetic": true
+  },
+  {
+    "_id": "r_demo_09",
+    "broker_id": "brk_07",
+    "contact_id": "c_demo_09",
+    "persona": "renter",
+    "status": "open",
+    "filters": {
+      "area": "Bangsar",
+      "budget_max": 1900,
+      "bedrooms": 1,
+      "property_type": "apartment"
+    },
+    "must_have": [],
+    "nice_to_have": [],
+    "lead_score": {
+      "value": 25,
+      "band": "cold",
+      "reasons": [
+        "started",
+        "area",
+        "budget"
+      ]
+    },
+    "shown": [],
+    "session_ids": [],
+    "revision": 1,
+    "opened_at": "2026-12-05T00:00:00Z",
+    "synthetic": true
+  },
+  {
+    "_id": "r_demo_10",
+    "broker_id": "brk_07",
+    "contact_id": "c_demo_10",
+    "persona": "renter",
+    "status": "open",
+    "filters": {
+      "area": "Bangsar South",
+      "budget_max": 1900,
+      "bedrooms": 2,
+      "property_type": "apartment"
+    },
+    "must_have": [],
+    "nice_to_have": [],
+    "lead_score": {
+      "value": 25,
+      "band": "cold",
+      "reasons": [
+        "started",
+        "area",
+        "budget"
+      ]
+    },
+    "shown": [],
+    "session_ids": [],
+    "revision": 1,
+    "opened_at": "2026-12-05T00:00:00Z",
+    "synthetic": true
+  },
+  {
+    "_id": "r_demo_11",
+    "broker_id": "brk_12",
+    "contact_id": "c_demo_11",
+    "persona": "renter",
+    "status": "open",
+    "filters": {
+      "area": "Bangsar South",
+      "budget_max": 1750,
+      "bedrooms": 2,
+      "property_type": "apartment"
+    },
+    "must_have": [],
+    "nice_to_have": [],
+    "lead_score": {
+      "value": 25,
+      "band": "cold",
+      "reasons": [
+        "started",
+        "area",
+        "budget"
+      ]
+    },
+    "shown": [],
+    "session_ids": [],
+    "revision": 1,
+    "opened_at": "2026-12-05T00:00:00Z",
+    "synthetic": true
+  },
+  {
+    "_id": "r_demo_12",
+    "broker_id": "brk_12",
+    "contact_id": "c_demo_12",
+    "persona": "renter",
+    "status": "open",
+    "filters": {
+      "area": "Bangsar South",
+      "budget_max": 1300,
+      "bedrooms": 1,
+      "property_type": "apartment"
+    },
+    "must_have": [],
+    "nice_to_have": [],
+    "lead_score": {
+      "value": 25,
+      "band": "cold",
+      "reasons": [
+        "started",
+        "area",
+        "budget"
+      ]
+    },
+    "shown": [],
+    "session_ids": [],
+    "revision": 1,
+    "opened_at": "2026-12-05T00:00:00Z",
+    "synthetic": true
+  }
+]

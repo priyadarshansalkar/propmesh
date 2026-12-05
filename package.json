@@ -1,0 +1,35 @@
+{
+  "name": "propmesh",
+  "version": "0.3.0",
+  "private": true,
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "prework:validate": "node scripts/validate-prework.mjs",
+    "seed:validate": "node scripts/validate-prework.mjs",
+    "dev:renter": "npm run dev -w @propmesh/renter",
+    "dev:agent": "npm run dev -w @propmesh/agent",
+    "dev:api": "npm run dev -w @propmesh/api",
+    "dev": "concurrently --kill-others --names renter,agent,api \"npm run dev:renter\" \"npm run dev:agent\" \"npm run dev:api\"",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "build": "npm run build --workspaces --if-present"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.56.1",
+    "@types/node": "24.10.1",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "concurrently": "9.2.5",
+    "eslint": "9.39.1",
+    "eslint-config-next": "16.5.0",
+    "typescript": "5.9.3",
+    "vitest": "5.1.2"
+  }
+}

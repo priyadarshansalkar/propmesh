@@ -1,0 +1,1122 @@
+[
+  {
+    "_id": 412,
+    "broker_id": "brk_07",
+    "share": "private",
+    "area": "Bangsar",
+    "beds": 1,
+    "baths": 1,
+    "rent": 1350,
+    "furnished": "partly",
+    "facing": "north-east",
+    "floor": 12,
+    "main_road_m": 300,
+    "available_from": "2026-12-15",
+    "status": "available",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.681699,
+        3.123132
+      ]
+    },
+    "title": "1-bedroom in Bangsar (sample)",
+    "address_hidden": "Unit 12-3, Bangsar sample tower",
+    "neighbourhood_summary": "Residential lane off a main road. Two schools within 1 km. Cafes and restaurants about 400 m away.",
+    "city": "Kuala Lumpur",
+    "transaction": "rent",
+    "property_type": "apartment",
+    "subtype": "apartment",
+    "photos": [],
+    "synthetic": true,
+    "floor_area_sqft": null,
+    "quality": {
+      "status": "seeded_sample"
+    }
+  },
+  {
+    "_id": 388,
+    "broker_id": "brk_07",
+    "share": "private",
+    "area": "Bangsar",
+    "beds": 1,
+    "baths": 1,
+    "rent": 1450,
+    "furnished": "fully",
+    "facing": null,
+    "floor": 5,
+    "main_road_m": 150,
+    "available_from": "2026-12-15",
+    "status": "available",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.688349,
+        3.12241
+      ]
+    },
+    "title": "1-bedroom in Bangsar (sample)",
+    "address_hidden": "Unit 5-9, Bangsar sample tower",
+    "neighbourhood_summary": "Close to the main road and shops; busier at night.",
+    "city": "Kuala Lumpur",
+    "transaction": "rent",
+    "property_type": "apartment",
+    "subtype": "apartment",
+    "photos": [],
+    "synthetic": true,
+    "floor_area_sqft": null,
+    "quality": {
+      "status": "seeded_sample"
+    }
+  },
+  {
+    "_id": 95,
+    "broker_id": "brk_07",
+    "share": "private",
+    "area": "Bangsar",
+    "beds": 1,
+    "baths": 1,
+    "rent": 1500,
+    "furnished": "unfurnished",
+    "facing": "south",
+    "floor": 8,
+    "main_road_m": 600,
+    "available_from": "2026-12-15",
+    "status": "available",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.696229,
+        3.113364
+      ]
+    },
+    "title": "1-bedroom in Bangsar (sample)",
+    "address_hidden": "Unit 8-6, Bangsar sample tower",
+    "neighbourhood_summary": "Quiet hillside street near a park (synthetic example).",
+    "city": "Kuala Lumpur",
+    "transaction": "rent",
+    "property_type": "apartment",
+    "subtype": "apartment",
+    "photos": [],
+    "synthetic": true,
+    "floor_area_sqft": null,
+    "quality": {
+      "status": "seeded_sample"
+    }
+  },
+  {
+    "_id": 517,
+    "broker_id": "brk_07",
+    "share": "private",
+    "area": "Bangsar",
+    "beds": 2,
+    "baths": 2,
+    "rent": 1800,
+    "furnished": "partly",
+    "facing": "east",
+    "floor": 15,
+    "main_road_m": 250,
+    "available_from": "2026-12-15",
+    "status": "available",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.682599,
+        3.121576
+      ]
+    },
+    "title": "2-bedroom in Bangsar (sample)",
+    "address_hidden": "Unit 15-8, Bangsar sample tower",
+    "neighbourhood_summary": "Condo with pool and gym; residential area.",
+    "city": "Kuala Lumpur",
+    "transaction": "rent",
+    "property_type": "apartment",
+    "subtype": "apartment",
+    "photos": [],
+    "synthetic": true,
+    "floor_area_sqft": null,
+    "quality": {
+      "status": "seeded_sample"
+    }
+  },
+  {
+    "_id": 233,
+    "broker_id": "brk_07",
+    "share": "private",
+    "area": "Bangsar",
+    "beds": 2,
+    "baths": 2,
+    "rent": 2300,
+    "furnished": "fully",
+    "facing": "west",
+    "floor": 20,
+    "main_road_m": 80,
+    "available_from": "2026-12-15",
+    "status": "available",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.682804,
+        3.126417
+      ]
+    },
+    "title": "2-bedroom in Bangsar (sample)",
+    "address_hidden": "Unit 20-4, Bangsar sample tower",
+    "neighbourhood_summary": "Right next to the main road and LRT; convenient but noisy.",
+    "city": "Kuala Lumpur",
+    "transaction": "rent",
+    "property_type": "apartment",
+    "subtype": "apartment",
+    "photos": [],
+    "synthetic": true,
+    "floor_area_sqft": null,
+    "quality": {
+      "status": "seeded_sample"
+    }
+  },
+  {
+    "_id": 140,
+    "broker_id": "brk_07",
+    "share": "private",
+    "area": "Bangsar",
+    "beds": 0,
+    "baths": 1,
+    "rent": 1100,
+    "furnished": "fully",
+    "facing": null,
+    "floor": 3,
+    "main_road_m": 60,
+    "available_from": "2026-12-15",
+    "status": "available",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.682149,
+        3.1278
+      ]
+    },
+    "title": "Studio in Bangsar (sample)",
+    "address_hidden": "Unit 3-1, Bangsar sample tower",
+    "neighbourhood_summary": "Studio above shops, next to the main road.",
+    "city": "Kuala Lumpur",
+    "transaction": "rent",
+    "property_type": "apartment",
+    "subtype": "apartment",
+    "photos": [],
+    "synthetic": true,
+    "floor_area_sqft": null,
+    "quality": {
+      "status": "seeded_sample"
+    }
+  },
+  {
+    "_id": 621,
+    "broker_id": "brk_07",
+    "share": "private",
+    "area": "Bangsar",
+    "beds": 1,
+    "baths": 1,
+    "rent": 1700,
+    "furnished": "partly",
+    "facing": "north",
+    "floor": 9,
+    "main_road_m": 400,
+    "available_from": "2026-12-15",
+    "status": "available",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.684205,
+        3.121607
+      ]
+    },
+    "title": "1-bedroom in Bangsar (sample)",
+    "address_hidden": "Unit 9-2, Bangsar sample tower",
+    "neighbourhood_summary": "Low-rise block on a residential street.",
+    "city": "Kuala Lumpur",
+    "transaction": "rent",
+    "property_type": "apartment",
+    "subtype": "apartment",
+    "photos": [],
+    "synthetic": true,
+    "floor_area_sqft": null,
+    "quality": {
+      "status": "seeded_sample"
+    }
+  },
+  {
+    "_id": 702,
+    "broker_id": "brk_07",
+    "share": "private",
+    "area": "Bangsar",
+    "beds": 3,
+    "baths": 3,
+    "rent": 2900,
+    "furnished": "unfurnished",
+    "facing": "south-east",
+    "floor": 4,
+    "main_road_m": 500,
+    "available_from": "2026-12-15",
+    "status": "available",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.690836,
+        3.123499
+      ]
+    },
+    "title": "3-bedroom in Bangsar (sample)",
+    "address_hidden": "Unit 4-3, Bangsar sample tower",
+    "neighbourhood_summary": "Family unit near schools and a park.",
+    "city": "Kuala Lumpur",
+    "transaction": "rent",
+    "property_type": "apartment",
+    "subtype": "apartment",
+    "photos": [],
+    "synthetic": true,
+    "floor_area_sqft": null,
+    "quality": {
+      "status": "seeded_sample"
+    }
+  },
+  {
+    "_id": 355,
+    "broker_id": "brk_07",
+    "share": "private",
+    "area": "Bangsar",
+    "beds": 1,
+    "baths": 1,
+    "rent": 1900,
+    "furnished": "fully",
+    "facing": "north-west",
+    "floor": 18,
+    "main_road_m": 200,
+    "available_from": "2026-12-15",
+    "status": "available",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.681891,
+        3.124359
+      ]
+    },
+    "title": "1-bedroom in Bangsar (sample)",
+    "address_hidden": "Unit 18-6, Bangsar sample tower",
+    "neighbourhood_summary": "High-rise near the LRT with city views.",
+    "city": "Kuala Lumpur",
+    "transaction": "rent",
+    "property_type": "apartment",
+    "subtype": "apartment",
+    "photos": [],
+    "synthetic": true,
+    "floor_area_sqft": null,
+    "quality": {
+      "status": "seeded_sample"
+    }
+  },
+  {
+    "_id": 801,
+    "broker_id": "brk_07",
+    "share": "private",
+    "area": "Bangsar South",
+    "beds": 2,
+    "baths": 2,
+    "rent": 1900,
+    "furnished": "fully",
+    "facing": "east",
+    "floor": 22,
+    "main_road_m": 300,
+    "available_from": "2026-12-15",
+    "status": "available",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.676116,
+        3.116203
+      ]
+    },
+    "title": "2-bedroom in Bangsar South (sample)",
+    "address_hidden": "Unit 22-2, Bangsar South sample tower",
+    "neighbourhood_summary": "Office district; quiet at weekends.",
+    "city": "Kuala Lumpur",
+    "transaction": "rent",
+    "property_type": "apartment",
+    "subtype": "apartment",
+    "photos": [],
+    "synthetic": true,
+    "floor_area_sqft": null,
+    "quality": {
+      "status": "seeded_sample"
+    }
+  },
+  {
+    "_id": 802,
+    "broker_id": "brk_07",
+    "share": "private",
+    "area": "Bangsar South",
+    "beds": 2,
+    "baths": 2,
+    "rent": 1750,
+    "furnished": "partly",
+    "facing": null,
+    "floor": 11,
+    "main_road_m": 500,
+    "available_from": "2026-12-15",
+    "status": "available",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.679202,
+        3.112803
+      ]
+    },
+    "title": "2-bedroom in Bangsar South (sample)",
+    "address_hidden": "Unit 11-3, Bangsar South sample tower",
+    "neighbourhood_summary": "Condo near a mall.",
+    "city": "Kuala Lumpur",
+    "transaction": "rent",
+    "property_type": "apartment",
+    "subtype": "apartment",
+    "photos": [],
+    "synthetic": true,
+    "floor_area_sqft": null,
+    "quality": {
+      "status": "seeded_sample"
+    }
+  },
+  {
+    "_id": 803,
+    "broker_id": "brk_07",
+    "share": "private",
+    "area": "Bangsar South",
+    "beds": 1,
+    "baths": 1,
+    "rent": 1300,
+    "furnished": "fully",
+    "facing": "west",
+    "floor": 7,
+    "main_road_m": 150,
+    "available_from": "2026-12-15",
+    "status": "available",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.674735,
+        3.115936
+      ]
+    },
+    "title": "1-bedroom in Bangsar South (sample)",
+    "address_hidden": "Unit 7-4, Bangsar South sample tower",
+    "neighbourhood_summary": "Serviced apartment next to the LRT.",
+    "city": "Kuala Lumpur",
+    "transaction": "rent",
+    "property_type": "apartment",
+    "subtype": "apartment",
+    "photos": [],
+    "synthetic": true,
+    "floor_area_sqft": null,
+    "quality": {
+      "status": "seeded_sample"
+    }
+  },
+  {
+    "_id": 804,
+    "broker_id": "brk_07",
+    "share": "private",
+    "area": "Bangsar South",
+    "beds": 3,
+    "baths": 3,
+    "rent": 2600,
+    "furnished": "partly",
+    "facing": "north",
+    "floor": 14,
+    "main_road_m": 700,
+    "available_from": "2026-12-15",
+    "status": "available",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.677948,
+        3.109442
+      ]
+    },
+    "title": "3-bedroom in Bangsar South (sample)",
+    "address_hidden": "Unit 14-5, Bangsar South sample tower",
+    "neighbourhood_summary": "Larger unit, residential side.",
+    "city": "Kuala Lumpur",
+    "transaction": "rent",
+    "property_type": "apartment",
+    "subtype": "apartment",
+    "photos": [],
+    "synthetic": true,
+    "floor_area_sqft": null,
+    "quality": {
+      "status": "seeded_sample"
+    }
+  },
+  {
+    "_id": 901,
+    "broker_id": "brk_12",
+    "share": "network",
+    "area": "Mont Kiara",
+    "beds": 3,
+    "baths": 3,
+    "rent": 2400,
+    "furnished": "fully",
+    "facing": "north",
+    "floor": 16,
+    "main_road_m": 400,
+    "available_from": "2026-12-15",
+    "status": "available",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.670506,
+        3.149979
+      ]
+    },
+    "title": "3-bedroom in Mont Kiara (sample)",
+    "address_hidden": "Unit 16-2, Mont Kiara sample tower",
+    "neighbourhood_summary": "Expat area with international schools nearby.",
+    "city": "Kuala Lumpur",
+    "transaction": "rent",
+    "property_type": "apartment",
+    "subtype": "apartment",
+    "photos": [],
+    "synthetic": true,
+    "floor_area_sqft": null,
+    "quality": {
+      "status": "seeded_sample"
+    }
+  },
+  {
+    "_id": 902,
+    "broker_id": "brk_12",
+    "share": "network",
+    "area": "Mont Kiara",
+    "beds": 2,
+    "baths": 2,
+    "rent": 2000,
+    "furnished": "partly",
+    "facing": "east",
+    "floor": 10,
+    "main_road_m": 600,
+    "available_from": "2026-12-15",
+    "status": "available",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.667745,
+        3.144771
+      ]
+    },
+    "title": "2-bedroom in Mont Kiara (sample)",
+    "address_hidden": "Unit 10-3, Mont Kiara sample tower",
+    "neighbourhood_summary": "Condo near international schools.",
+    "city": "Kuala Lumpur",
+    "transaction": "rent",
+    "property_type": "apartment",
+    "subtype": "apartment",
+    "photos": [],
+    "synthetic": true,
+    "floor_area_sqft": null,
+    "quality": {
+      "status": "seeded_sample"
+    }
+  },
+  {
+    "_id": 903,
+    "broker_id": "brk_12",
+    "share": "network",
+    "area": "Mont Kiara",
+    "beds": 1,
+    "baths": 1,
+    "rent": 1800,
+    "furnished": "fully",
+    "facing": null,
+    "floor": 6,
+    "main_road_m": 200,
+    "available_from": "2026-12-15",
+    "status": "available",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.678991,
+        3.172
+      ]
+    },
+    "title": "1-bedroom in Mont Kiara (sample)",
+    "address_hidden": "Unit 6-4, Mont Kiara sample tower",
+    "neighbourhood_summary": "Near shops and cafes.",
+    "city": "Kuala Lumpur",
+    "transaction": "rent",
+    "property_type": "apartment",
+    "subtype": "apartment",
+    "photos": [],
+    "synthetic": true,
+    "floor_area_sqft": null,
+    "quality": {
+      "status": "seeded_sample"
+    }
+  },
+  {
+    "_id": 904,
+    "broker_id": "brk_12",
+    "share": "network",
+    "area": "Mont Kiara",
+    "beds": 0,
+    "baths": 1,
+    "rent": 1500,
+    "furnished": "fully",
+    "facing": "south",
+    "floor": 2,
+    "main_road_m": 100,
+    "available_from": "2026-12-15",
+    "status": "available",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.677695,
+        3.167476
+      ]
+    },
+    "title": "Studio in Mont Kiara (sample)",
+    "address_hidden": "Unit 2-5, Mont Kiara sample tower",
+    "neighbourhood_summary": "Studio near the main road.",
+    "city": "Kuala Lumpur",
+    "transaction": "rent",
+    "property_type": "apartment",
+    "subtype": "apartment",
+    "photos": [],
+    "synthetic": true,
+    "floor_area_sqft": null,
+    "quality": {
+      "status": "seeded_sample"
+    }
+  },
+  {
+    "_id": 301,
+    "broker_id": "brk_07",
+    "share": "private",
+    "area": "Cheras",
+    "beds": 3,
+    "baths": 3,
+    "rent": 1600,
+    "furnished": "unfurnished",
+    "facing": "west",
+    "floor": 5,
+    "main_road_m": 350,
+    "available_from": "2026-12-15",
+    "status": "available",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.742297,
+        3.079
+      ]
+    },
+    "title": "3-bedroom in Cheras (sample)",
+    "address_hidden": "Unit 5-2, Cheras sample tower",
+    "neighbourhood_summary": "Family area near a market.",
+    "city": "Kuala Lumpur",
+    "transaction": "rent",
+    "property_type": "apartment",
+    "subtype": "apartment",
+    "photos": [],
+    "synthetic": true,
+    "floor_area_sqft": null,
+    "quality": {
+      "status": "seeded_sample"
+    }
+  },
+  {
+    "_id": 302,
+    "broker_id": "brk_07",
+    "share": "private",
+    "area": "Cheras",
+    "beds": 2,
+    "baths": 2,
+    "rent": 1200,
+    "furnished": "partly",
+    "facing": "east",
+    "floor": 9,
+    "main_road_m": 120,
+    "available_from": "2026-12-15",
+    "status": "available",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.74043,
+        3.07822
+      ]
+    },
+    "title": "2-bedroom in Cheras (sample)",
+    "address_hidden": "Unit 9-3, Cheras sample tower",
+    "neighbourhood_summary": "Near the MRT and shops.",
+    "city": "Kuala Lumpur",
+    "transaction": "rent",
+    "property_type": "apartment",
+    "subtype": "apartment",
+    "photos": [],
+    "synthetic": true,
+    "floor_area_sqft": null,
+    "quality": {
+      "status": "seeded_sample"
+    }
+  },
+  {
+    "_id": 303,
+    "broker_id": "brk_07",
+    "share": "private",
+    "area": "Cheras",
+    "beds": 1,
+    "baths": 1,
+    "rent": 900,
+    "furnished": "unfurnished",
+    "facing": null,
+    "floor": 3,
+    "main_road_m": 200,
+    "available_from": "2026-12-15",
+    "status": "available",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.744454,
+        3.075928
+      ]
+    },
+    "title": "1-bedroom in Cheras (sample)",
+    "address_hidden": "Unit 3-4, Cheras sample tower",
+    "neighbourhood_summary": "Low-cost unit in a quiet block.",
+    "city": "Kuala Lumpur",
+    "transaction": "rent",
+    "property_type": "apartment",
+    "subtype": "apartment",
+    "photos": [],
+    "synthetic": true,
+    "floor_area_sqft": null,
+    "quality": {
+      "status": "seeded_sample"
+    }
+  },
+  {
+    "_id": 501,
+    "broker_id": "brk_12",
+    "share": "private",
+    "area": "KLCC",
+    "beds": 1,
+    "baths": 1,
+    "rent": 2600,
+    "furnished": "fully",
+    "facing": "north",
+    "floor": 30,
+    "main_road_m": 100,
+    "available_from": "2026-12-15",
+    "status": "available",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.715568,
+        3.157268
+      ]
+    },
+    "title": "1-bedroom in KLCC (sample)",
+    "address_hidden": "Unit 30-2, KLCC sample tower",
+    "neighbourhood_summary": "City centre, walking distance to the park.",
+    "city": "Kuala Lumpur",
+    "transaction": "rent",
+    "property_type": "apartment",
+    "subtype": "apartment",
+    "photos": [],
+    "synthetic": true,
+    "floor_area_sqft": null,
+    "quality": {
+      "status": "seeded_sample"
+    }
+  },
+  {
+    "_id": 502,
+    "broker_id": "brk_12",
+    "share": "private",
+    "area": "KLCC",
+    "beds": 2,
+    "baths": 2,
+    "rent": 3800,
+    "furnished": "fully",
+    "facing": "south-west",
+    "floor": 35,
+    "main_road_m": 150,
+    "available_from": "2026-12-15",
+    "status": "available",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.716102,
+        3.155903
+      ]
+    },
+    "title": "2-bedroom in KLCC (sample)",
+    "address_hidden": "Unit 35-3, KLCC sample tower",
+    "neighbourhood_summary": "Luxury condo with skyline views.",
+    "city": "Kuala Lumpur",
+    "transaction": "rent",
+    "property_type": "apartment",
+    "subtype": "apartment",
+    "photos": [],
+    "synthetic": true,
+    "floor_area_sqft": null,
+    "quality": {
+      "status": "seeded_sample"
+    }
+  },
+  {
+    "_id": 1101,
+    "broker_id": "brk_07",
+    "share": "private",
+    "area": "Titiwangsa",
+    "beds": 1,
+    "baths": 1,
+    "rent": 1200,
+    "furnished": "partly",
+    "facing": "east",
+    "floor": 8,
+    "main_road_m": 200,
+    "available_from": "2026-12-15",
+    "status": "available",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.699304,
+        3.172117
+      ]
+    },
+    "title": "1-bedroom in Titiwangsa (sample)",
+    "address_hidden": "Unit 8-2, Titiwangsa sample tower",
+    "neighbourhood_summary": "Near the lake gardens.",
+    "city": "Kuala Lumpur",
+    "transaction": "rent",
+    "property_type": "apartment",
+    "subtype": "apartment",
+    "photos": [],
+    "synthetic": true,
+    "floor_area_sqft": null,
+    "quality": {
+      "status": "seeded_sample"
+    }
+  },
+  {
+    "_id": 1102,
+    "broker_id": "brk_07",
+    "share": "private",
+    "area": "Titiwangsa",
+    "beds": 1,
+    "baths": 1,
+    "rent": 1450,
+    "furnished": "fully",
+    "facing": null,
+    "floor": 12,
+    "main_road_m": 350,
+    "available_from": "2026-12-15",
+    "status": "available",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.701733,
+        3.169907
+      ]
+    },
+    "title": "1-bedroom in Titiwangsa (sample)",
+    "address_hidden": "Unit 12-3, Titiwangsa sample tower",
+    "neighbourhood_summary": "Condo near the monorail.",
+    "city": "Kuala Lumpur",
+    "transaction": "rent",
+    "property_type": "apartment",
+    "subtype": "apartment",
+    "photos": [],
+    "synthetic": true,
+    "floor_area_sqft": null,
+    "quality": {
+      "status": "seeded_sample"
+    }
+  },
+  {
+    "_id": 1103,
+    "broker_id": "brk_07",
+    "share": "private",
+    "area": "Titiwangsa",
+    "beds": 2,
+    "baths": 2,
+    "rent": 1600,
+    "furnished": "partly",
+    "facing": "north",
+    "floor": 6,
+    "main_road_m": 250,
+    "available_from": "2026-12-15",
+    "status": "available",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.699635,
+        3.170035
+      ]
+    },
+    "title": "2-bedroom in Titiwangsa (sample)",
+    "address_hidden": "Unit 6-4, Titiwangsa sample tower",
+    "neighbourhood_summary": "Family block near schools.",
+    "city": "Kuala Lumpur",
+    "transaction": "rent",
+    "property_type": "apartment",
+    "subtype": "apartment",
+    "photos": [],
+    "synthetic": true,
+    "floor_area_sqft": null,
+    "quality": {
+      "status": "seeded_sample"
+    }
+  },
+  {
+    "_id": 1104,
+    "broker_id": "brk_07",
+    "share": "private",
+    "area": "Titiwangsa",
+    "beds": 3,
+    "baths": 3,
+    "rent": 2200,
+    "furnished": "unfurnished",
+    "facing": "south",
+    "floor": 4,
+    "main_road_m": 500,
+    "available_from": "2026-12-15",
+    "status": "available",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.701283,
+        3.166619
+      ]
+    },
+    "title": "3-bedroom in Titiwangsa (sample)",
+    "address_hidden": "Unit 4-5, Titiwangsa sample tower",
+    "neighbourhood_summary": "Larger unit on a quiet street.",
+    "city": "Kuala Lumpur",
+    "transaction": "rent",
+    "property_type": "apartment",
+    "subtype": "apartment",
+    "photos": [],
+    "synthetic": true,
+    "floor_area_sqft": null,
+    "quality": {
+      "status": "seeded_sample"
+    }
+  },
+  {
+    "_id": 1201,
+    "broker_id": "brk_07",
+    "share": "private",
+    "area": "Bangsar",
+    "beds": 4,
+    "baths": 3,
+    "rent": 6800,
+    "furnished": "partly",
+    "facing": null,
+    "floor": null,
+    "main_road_m": null,
+    "available_from": "2026-12-15",
+    "status": "available",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.671,
+        3.13
+      ]
+    },
+    "title": "4-bedroom landed home in Bangsar (sample)",
+    "address_hidden": "Synthetic landed unit 1201",
+    "neighbourhood_summary": "Synthetic example; proximity computed from fixture places.",
+    "city": "Kuala Lumpur",
+    "transaction": "rent",
+    "property_type": "landed",
+    "subtype": "terrace",
+    "photos": [],
+    "synthetic": true,
+    "floor_area_sqft": 2000,
+    "quality": {
+      "status": "seeded_sample"
+    }
+  },
+  {
+    "_id": 1202,
+    "broker_id": "brk_07",
+    "share": "private",
+    "area": "Bangsar South",
+    "beds": 4,
+    "baths": 3,
+    "rent": 5600,
+    "furnished": "partly",
+    "facing": null,
+    "floor": null,
+    "main_road_m": null,
+    "available_from": "2026-12-15",
+    "status": "available",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.6655,
+        3.1105
+      ]
+    },
+    "title": "4-bedroom landed home in Bangsar South (sample)",
+    "address_hidden": "Synthetic landed unit 1202",
+    "neighbourhood_summary": "Synthetic example; proximity computed from fixture places.",
+    "city": "Kuala Lumpur",
+    "transaction": "rent",
+    "property_type": "landed",
+    "subtype": "terrace",
+    "photos": [],
+    "synthetic": true,
+    "floor_area_sqft": 2000,
+    "quality": {
+      "status": "seeded_sample"
+    }
+  },
+  {
+    "_id": 1203,
+    "broker_id": "brk_15",
+    "share": "network",
+    "area": "Cheras",
+    "beds": 4,
+    "baths": 3,
+    "rent": 4500,
+    "furnished": "partly",
+    "facing": null,
+    "floor": null,
+    "main_road_m": null,
+    "available_from": "2026-12-15",
+    "status": "available",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.727,
+        3.087
+      ]
+    },
+    "title": "4-bedroom landed home in Cheras (sample)",
+    "address_hidden": "Synthetic landed unit 1203",
+    "neighbourhood_summary": "Synthetic example; proximity computed from fixture places.",
+    "city": "Kuala Lumpur",
+    "transaction": "rent",
+    "property_type": "landed",
+    "subtype": "terrace",
+    "photos": [],
+    "synthetic": true,
+    "floor_area_sqft": 2000,
+    "quality": {
+      "status": "seeded_sample"
+    }
+  },
+  {
+    "_id": 1204,
+    "broker_id": "brk_12",
+    "share": "network",
+    "area": "Mont Kiara",
+    "beds": 5,
+    "baths": 3,
+    "rent": 8500,
+    "furnished": "partly",
+    "facing": null,
+    "floor": null,
+    "main_road_m": null,
+    "available_from": "2026-12-15",
+    "status": "available",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.65,
+        3.17
+      ]
+    },
+    "title": "5-bedroom landed home in Mont Kiara (sample)",
+    "address_hidden": "Synthetic landed unit 1204",
+    "neighbourhood_summary": "Synthetic example; proximity computed from fixture places.",
+    "city": "Kuala Lumpur",
+    "transaction": "rent",
+    "property_type": "landed",
+    "subtype": "terrace",
+    "photos": [],
+    "synthetic": true,
+    "floor_area_sqft": 2000,
+    "quality": {
+      "status": "seeded_sample"
+    }
+  },
+  {
+    "_id": 1205,
+    "broker_id": "brk_07",
+    "share": "private",
+    "area": "Titiwangsa",
+    "beds": 4,
+    "baths": 3,
+    "rent": 5900,
+    "furnished": "partly",
+    "facing": null,
+    "floor": null,
+    "main_road_m": null,
+    "available_from": "2026-12-15",
+    "status": "available",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.704,
+        3.18
+      ]
+    },
+    "title": "4-bedroom landed home in Titiwangsa (sample)",
+    "address_hidden": "Synthetic landed unit 1205",
+    "neighbourhood_summary": "Synthetic example; proximity computed from fixture places.",
+    "city": "Kuala Lumpur",
+    "transaction": "rent",
+    "property_type": "landed",
+    "subtype": "terrace",
+    "photos": [],
+    "synthetic": true,
+    "floor_area_sqft": 2000,
+    "quality": {
+      "status": "seeded_sample"
+    }
+  },
+  {
+    "_id": 1206,
+    "broker_id": "brk_15",
+    "share": "network",
+    "area": "KLCC",
+    "beds": 5,
+    "baths": 3,
+    "rent": 10500,
+    "furnished": "partly",
+    "facing": null,
+    "floor": null,
+    "main_road_m": null,
+    "available_from": "2026-12-15",
+    "status": "available",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.712,
+        3.157
+      ]
+    },
+    "title": "5-bedroom landed home in KLCC (sample)",
+    "address_hidden": "Synthetic landed unit 1206",
+    "neighbourhood_summary": "Synthetic example; proximity computed from fixture places.",
+    "city": "Kuala Lumpur",
+    "transaction": "rent",
+    "property_type": "landed",
+    "subtype": "terrace",
+    "photos": [],
+    "synthetic": true,
+    "floor_area_sqft": 2000,
+    "quality": {
+      "status": "seeded_sample"
+    }
+  }
+]

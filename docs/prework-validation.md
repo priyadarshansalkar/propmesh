@@ -1,0 +1,2 @@
+# Packaging validation — v3.0
+Existing v2.2 canonical seed JSON and image manifest preserved byte-for-byte. Run `node scripts/validate-prework.mjs` to verify hashes, fixture references, scope, pending projection and skill manifests. See validation output in docs/validation-output.txt. No actual application build, dependency installation, live services, browser execution, image generation, or cloud deployment performed. This is instructions and fixtures, not migrated running code.

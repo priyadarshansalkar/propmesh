@@ -1,0 +1,31 @@
+{
+  "synthetic": true,
+  "broker": "Sample broker",
+  "ownInventory": 23,
+  "activeLeads": 10,
+  "hotLeads": 4,
+  "viewings": 8,
+  "pendingApprovals": 2,
+  "notifications": [
+    {
+      "id": "n_demo_01",
+      "type": "VIEWING_REQUESTED",
+      "read": false
+    },
+    {
+      "id": "n_demo_02",
+      "type": "VIEWING_REQUESTED",
+      "read": false
+    },
+    {
+      "id": "n_demo_03",
+      "type": "VIEWING_REQUESTED",
+      "read": false
+    },
+    {
+      "id": "n_demo_04",
+      "type": "VIEWING_REQUESTED",
+      "read": false
+    }
+  ]
+}

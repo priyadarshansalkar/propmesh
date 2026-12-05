@@ -1,0 +1,32 @@
+{
+  "dataset": "propmesh-kl-synthetic",
+  "version": "1.0.0",
+  "synthetic": true,
+  "asset_status": "planned_only",
+  "counts": {
+    "listings": 32,
+    "apartments": 26,
+    "landed": 6,
+    "brokers": 3,
+    "areas": 8,
+    "places": 32,
+    "contacts": 12,
+    "requests": 12,
+    "viewings": 8,
+    "share_requests": 6,
+    "notifications": 6,
+    "image_slots": 64
+  },
+  "sha256": {
+    "areas.json": "60123d587b94ec7b2401a9af9b8329e64a70b42d2f4728818c55985e47dd48cd",
+    "brokers.json": "99c77f63f8bccae4b8e3b3703dc9d77bd903c4ab33c96b708a3409805e80d90b",
+    "contacts.json": "74bf28407bf690bdf26d617a042f4dd3690ae114d8b9152ef59bcd0a79f50779",
+    "image-manifest.json": "3a419fdfeab10f522af5ea4193d4de1836b99ae76d0dd165f6d6292d2b58be85",
+    "listings.json": "4200785e0039d0451119f9d8be799e0528a663860005473b6b0fa2690c912576",
+    "notifications.json": "8fa1b07a2b8c3fd26d7f680ced0f9859a3101f747902f1fcd4d6572c66e598c4",
+    "places.json": "0fa1930e3c8b74d609a8cbb37de8284554ab06d980d82d49af75d582f5a29b5b",
+    "requests.json": "07f8db82ca61538849d058c6b33310d64b1fe596fd6dc7e6add4d3070dd82984",
+    "share_requests.json": "38217d82f9b6273bc98e1db3a2ab29269aa47925beff2fff0c3b624a7b88ce65",
+    "viewings.json": "cd5ca1e8973ffbffc41a79d9e5a45be7f0ea910c6caebb9e0f0605d056fc2124"
+  }
+}

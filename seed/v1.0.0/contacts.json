@@ -1,0 +1,266 @@
+[
+  {
+    "_id": "c_demo_01",
+    "broker_id": "brk_07",
+    "display_name": "Sample Renter 01",
+    "identities": {
+      "phone_verified": false,
+      "web_vids": []
+    },
+    "personas": [
+      {
+        "type": "renter",
+        "source": "synthetic_fixture",
+        "first_seen": "2026-12-05T00:00:00Z"
+      }
+    ],
+    "consent": {
+      "whatsapp_opt_in": false,
+      "opted_out_at": null
+    },
+    "synthetic": true,
+    "created_at": "2026-12-05T00:00:00Z"
+  },
+  {
+    "_id": "c_demo_02",
+    "broker_id": "brk_07",
+    "display_name": "Sample Renter 02",
+    "identities": {
+      "phone_verified": false,
+      "web_vids": []
+    },
+    "personas": [
+      {
+        "type": "renter",
+        "source": "synthetic_fixture",
+        "first_seen": "2026-12-05T00:00:00Z"
+      }
+    ],
+    "consent": {
+      "whatsapp_opt_in": false,
+      "opted_out_at": null
+    },
+    "synthetic": true,
+    "created_at": "2026-12-05T00:00:00Z"
+  },
+  {
+    "_id": "c_demo_03",
+    "broker_id": "brk_07",
+    "display_name": "Sample Renter 03",
+    "identities": {
+      "phone_verified": false,
+      "web_vids": []
+    },
+    "personas": [
+      {
+        "type": "renter",
+        "source": "synthetic_fixture",
+        "first_seen": "2026-12-05T00:00:00Z"
+      }
+    ],
+    "consent": {
+      "whatsapp_opt_in": false,
+      "opted_out_at": null
+    },
+    "synthetic": true,
+    "created_at": "2026-12-05T00:00:00Z"
+  },
+  {
+    "_id": "c_demo_04",
+    "broker_id": "brk_07",
+    "display_name": "Sample Renter 04",
+    "identities": {
+      "phone_verified": false,
+      "web_vids": []
+    },
+    "personas": [
+      {
+        "type": "renter",
+        "source": "synthetic_fixture",
+        "first_seen": "2026-12-05T00:00:00Z"
+      }
+    ],
+    "consent": {
+      "whatsapp_opt_in": false,
+      "opted_out_at": null
+    },
+    "synthetic": true,
+    "created_at": "2026-12-05T00:00:00Z"
+  },
+  {
+    "_id": "c_demo_05",
+    "broker_id": "brk_07",
+    "display_name": "Sample Renter 05",
+    "identities": {
+      "phone_verified": false,
+      "web_vids": []
+    },
+    "personas": [
+      {
+        "type": "renter",
+        "source": "synthetic_fixture",
+        "first_seen": "2026-12-05T00:00:00Z"
+      }
+    ],
+    "consent": {
+      "whatsapp_opt_in": false,
+      "opted_out_at": null
+    },
+    "synthetic": true,
+    "created_at": "2026-12-05T00:00:00Z"
+  },
+  {
+    "_id": "c_demo_06",
+    "broker_id": "brk_07",
+    "display_name": "Sample Renter 06",
+    "identities": {
+      "phone_verified": false,
+      "web_vids": []
+    },
+    "personas": [
+      {
+        "type": "renter",
+        "source": "synthetic_fixture",
+        "first_seen": "2026-12-05T00:00:00Z"
+      }
+    ],
+    "consent": {
+      "whatsapp_opt_in": false,
+      "opted_out_at": null
+    },
+    "synthetic": true,
+    "created_at": "2026-12-05T00:00:00Z"
+  },
+  {
+    "_id": "c_demo_07",
+    "broker_id": "brk_07",
+    "display_name": "Sample Renter 07",
+    "identities": {
+      "phone_verified": false,
+      "web_vids": []
+    },
+    "personas": [
+      {
+        "type": "renter",
+        "source": "synthetic_fixture",
+        "first_seen": "2026-12-05T00:00:00Z"
+      }
+    ],
+    "consent": {
+      "whatsapp_opt_in": false,
+      "opted_out_at": null
+    },
+    "synthetic": true,
+    "created_at": "2026-12-05T00:00:00Z"
+  },
+  {
+    "_id": "c_demo_08",
+    "broker_id": "brk_07",
+    "display_name": "Sample Renter 08",
+    "identities": {
+      "phone_verified": false,
+      "web_vids": []
+    },
+    "personas": [
+      {
+        "type": "renter",
+        "source": "synthetic_fixture",
+        "first_seen": "2026-12-05T00:00:00Z"
+      }
+    ],
+    "consent": {
+      "whatsapp_opt_in": false,
+      "opted_out_at": null
+    },
+    "synthetic": true,
+    "created_at": "2026-12-05T00:00:00Z"
+  },
+  {
+    "_id": "c_demo_09",
+    "broker_id": "brk_07",
+    "display_name": "Sample Renter 09",
+    "identities": {
+      "phone_verified": false,
+      "web_vids": []
+    },
+    "personas": [
+      {
+        "type": "renter",
+        "source": "synthetic_fixture",
+        "first_seen": "2026-12-05T00:00:00Z"
+      }
+    ],
+    "consent": {
+      "whatsapp_opt_in": false,
+      "opted_out_at": null
+    },
+    "synthetic": true,
+    "created_at": "2026-12-05T00:00:00Z"
+  },
+  {
+    "_id": "c_demo_10",
+    "broker_id": "brk_07",
+    "display_name": "Sample Renter 10",
+    "identities": {
+      "phone_verified": false,
+      "web_vids": []
+    },
+    "personas": [
+      {
+        "type": "renter",
+        "source": "synthetic_fixture",
+        "first_seen": "2026-12-05T00:00:00Z"
+      }
+    ],
+    "consent": {
+      "whatsapp_opt_in": false,
+      "opted_out_at": null
+    },
+    "synthetic": true,
+    "created_at": "2026-12-05T00:00:00Z"
+  },
+  {
+    "_id": "c_demo_11",
+    "broker_id": "brk_12",
+    "display_name": "Sample Renter 11",
+    "identities": {
+      "phone_verified": false,
+      "web_vids": []
+    },
+    "personas": [
+      {
+        "type": "renter",
+        "source": "synthetic_fixture",
+        "first_seen": "2026-12-05T00:00:00Z"
+      }
+    ],
+    "consent": {
+      "whatsapp_opt_in": false,
+      "opted_out_at": null
+    },
+    "synthetic": true,
+    "created_at": "2026-12-05T00:00:00Z"
+  },
+  {
+    "_id": "c_demo_12",
+    "broker_id": "brk_12",
+    "display_name": "Sample Renter 12",
+    "identities": {
+      "phone_verified": false,
+      "web_vids": []
+    },
+    "personas": [
+      {
+        "type": "renter",
+        "source": "synthetic_fixture",
+        "first_seen": "2026-12-05T00:00:00Z"
+      }
+    ],
+    "consent": {
+      "whatsapp_opt_in": false,
+      "opted_out_at": null
+    },
+    "synthetic": true,
+    "created_at": "2026-12-05T00:00:00Z"
+  }
+]

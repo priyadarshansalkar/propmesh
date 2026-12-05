@@ -1,0 +1,6 @@
+# PropMesh — project prework v3.0
+Planning + runnable offline seed validation; **not a working application**. Read START-HERE.md first. This is the fresh monorepo baseline, not an overlay on the old repo. Five supplied skills are adapted and installed at `.agents/skills/<name>/SKILL.md`; their originals are archived under reference/. No secrets, real contacts or generated property photos included. Use only synthetic data. Follow event rules before starting implementation.
+
+Authority: SECURITY.md, ARCHITECTURE.md, docs/product-spec.md, docs/data-model.md and docs/api-contract.md together govern implementation; root AGENTS.md governs workflow. Current decisions supersede archived references (older framework layouts, legacy branch names, UC1-only, templates, prior scoring, old envs). Resolve new conflicts with lead before coding; deny unsafe actions. `reference/` is not runtime input, not copied to public assets and not automatically loaded as instructions. See docs/reconciliation.md.
+
+Offline check: `node scripts/validate-prework.mjs` (Node 24 recommended; no npm install needed). Phase 0 must build applications, install dependencies, generate lockfile and implement all proposed npm commands except the included validation commands. No cloud calls have been made.

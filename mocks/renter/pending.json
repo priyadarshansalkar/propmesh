@@ -1,0 +1,25 @@
+{
+  "message_id": "mock_msg_2",
+  "revision": 1,
+  "type": "property_results",
+  "text": "Partner listing pending approval.",
+  "cards": [
+    {
+      "kind": "pending",
+      "share_ref": "mock_share_1",
+      "area": "Mont Kiara",
+      "beds": 2,
+      "rent": 2000,
+      "relaxed_label": null
+    }
+  ],
+  "actions": [],
+  "filters": {
+    "area": "Mont Kiara",
+    "budget_max": 2000,
+    "bedrooms": 2,
+    "property_type": null,
+    "must_have": [],
+    "nice_to_have": []
+  }
+}

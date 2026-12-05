@@ -1,0 +1,16 @@
+PASS: manifest hashes, counts, unique IDs, fixture references, scope, pending mock projection, five skill manifests.
+{
+  "listings": 32,
+  "apartments": 26,
+  "landed": 6,
+  "brokers": 3,
+  "areas": 8,
+  "places": 32,
+  "contacts": 12,
+  "requests": 12,
+  "viewings": 8,
+  "share_requests": 6,
+  "notifications": 6,
+  "image_slots": 64
+}
+Not run: application, live services, AI evals, browser tests. Images planned only.

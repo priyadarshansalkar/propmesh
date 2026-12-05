@@ -1,0 +1,145 @@
+[
+  {
+    "name": "Bangsar",
+    "aliases": [
+      "bangsar"
+    ],
+    "center": {
+      "type": "Point",
+      "coordinates": [
+        101.671,
+        3.13
+      ]
+    },
+    "nearby": [
+      "Bangsar South",
+      "Sri Hartamas",
+      "Mont Kiara"
+    ],
+    "synthetic": true
+  },
+  {
+    "name": "Bangsar South",
+    "aliases": [
+      "bangsar south"
+    ],
+    "center": {
+      "type": "Point",
+      "coordinates": [
+        101.6655,
+        3.1105
+      ]
+    },
+    "nearby": [
+      "Bangsar"
+    ],
+    "synthetic": true
+  },
+  {
+    "name": "Mont Kiara",
+    "aliases": [
+      "mont kiara",
+      "montkiara"
+    ],
+    "center": {
+      "type": "Point",
+      "coordinates": [
+        101.65,
+        3.17
+      ]
+    },
+    "nearby": [
+      "Sri Hartamas",
+      "Bangsar"
+    ],
+    "synthetic": true
+  },
+  {
+    "name": "Sri Hartamas",
+    "aliases": [
+      "sri hartamas",
+      "hartamas"
+    ],
+    "center": {
+      "type": "Point",
+      "coordinates": [
+        101.65,
+        3.162
+      ]
+    },
+    "nearby": [
+      "Mont Kiara",
+      "Bangsar"
+    ],
+    "synthetic": true
+  },
+  {
+    "name": "Cheras",
+    "aliases": [
+      "cheras"
+    ],
+    "center": {
+      "type": "Point",
+      "coordinates": [
+        101.727,
+        3.087
+      ]
+    },
+    "nearby": [],
+    "synthetic": true
+  },
+  {
+    "name": "KLCC",
+    "aliases": [
+      "klcc"
+    ],
+    "center": {
+      "type": "Point",
+      "coordinates": [
+        101.712,
+        3.157
+      ]
+    },
+    "nearby": [
+      "Titiwangsa"
+    ],
+    "synthetic": true
+  },
+  {
+    "name": "TTDI",
+    "aliases": [
+      "ttdi",
+      "taman tun dr ismail",
+      "taman tun"
+    ],
+    "center": {
+      "type": "Point",
+      "coordinates": [
+        101.63,
+        3.14
+      ]
+    },
+    "nearby": [
+      "Bangsar",
+      "Mont Kiara"
+    ],
+    "synthetic": true
+  },
+  {
+    "name": "Titiwangsa",
+    "aliases": [
+      "titiwangsa"
+    ],
+    "center": {
+      "type": "Point",
+      "coordinates": [
+        101.704,
+        3.18
+      ]
+    },
+    "nearby": [
+      "KLCC"
+    ],
+    "synthetic": true
+  }
+]

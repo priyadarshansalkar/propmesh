@@ -1,0 +1,62 @@
+[
+  {
+    "_id": "n_demo_01",
+    "broker_id": "brk_07",
+    "event_key": "seed:v_demo_01",
+    "type": "VIEWING_REQUESTED",
+    "entity_id": "v_demo_01",
+    "created_at": "2026-12-05T00:00:00Z",
+    "read_at": null,
+    "synthetic": true
+  },
+  {
+    "_id": "n_demo_02",
+    "broker_id": "brk_07",
+    "event_key": "seed:v_demo_02",
+    "type": "VIEWING_REQUESTED",
+    "entity_id": "v_demo_02",
+    "created_at": "2026-12-05T00:00:00Z",
+    "read_at": null,
+    "synthetic": true
+  },
+  {
+    "_id": "n_demo_03",
+    "broker_id": "brk_07",
+    "event_key": "seed:v_demo_03",
+    "type": "VIEWING_REQUESTED",
+    "entity_id": "v_demo_03",
+    "created_at": "2026-12-05T00:00:00Z",
+    "read_at": null,
+    "synthetic": true
+  },
+  {
+    "_id": "n_demo_04",
+    "broker_id": "brk_07",
+    "event_key": "seed:v_demo_04",
+    "type": "VIEWING_REQUESTED",
+    "entity_id": "v_demo_04",
+    "created_at": "2026-12-05T00:00:00Z",
+    "read_at": null,
+    "synthetic": true
+  },
+  {
+    "_id": "n_demo_05",
+    "broker_id": "brk_12",
+    "event_key": "seed:sh_demo_01",
+    "type": "SHARE_REQUESTED",
+    "entity_id": "sh_demo_01",
+    "created_at": "2026-12-05T00:00:00Z",
+    "read_at": null,
+    "synthetic": true
+  },
+  {
+    "_id": "n_demo_06",
+    "broker_id": "brk_12",
+    "event_key": "seed:sh_demo_02",
+    "type": "SHARE_REQUESTED",
+    "entity_id": "sh_demo_02",
+    "created_at": "2026-12-05T00:00:00Z",
+    "read_at": null,
+    "synthetic": true
+  }
+]

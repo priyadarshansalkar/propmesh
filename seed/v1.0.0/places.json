@@ -1,0 +1,450 @@
+[
+  {
+    "name": "Bangsar LRT",
+    "type": "lrt_mrt",
+    "area": "Bangsar",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.679,
+        3.1278
+      ]
+    },
+    "_id": "place_001",
+    "synthetic": true
+  },
+  {
+    "name": "Bangsar Community School (sample)",
+    "type": "school",
+    "area": "Bangsar",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.671,
+        3.134492
+      ]
+    },
+    "_id": "place_002",
+    "synthetic": true
+  },
+  {
+    "name": "Bangsar Medical Centre (sample)",
+    "type": "hospital",
+    "area": "Bangsar",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.668538,
+        3.123247
+      ]
+    },
+    "_id": "place_003",
+    "synthetic": true
+  },
+  {
+    "name": "Bangsar Mall (sample)",
+    "type": "mall",
+    "area": "Bangsar",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.675675,
+        3.127305
+      ]
+    },
+    "_id": "place_004",
+    "synthetic": true
+  },
+  {
+    "name": "Abdullah Hukum LRT",
+    "type": "lrt_mrt",
+    "area": "Bangsar South",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.673,
+        3.118
+      ]
+    },
+    "_id": "place_005",
+    "synthetic": true
+  },
+  {
+    "name": "Bangsar South Community School (sample)",
+    "type": "school",
+    "area": "Bangsar South",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.6655,
+        3.114992
+      ]
+    },
+    "_id": "place_006",
+    "synthetic": true
+  },
+  {
+    "name": "Bangsar South Medical Centre (sample)",
+    "type": "hospital",
+    "area": "Bangsar South",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.663038,
+        3.103747
+      ]
+    },
+    "_id": "place_007",
+    "synthetic": true
+  },
+  {
+    "name": "Bangsar South Mall (sample)",
+    "type": "mall",
+    "area": "Bangsar South",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.670175,
+        3.107805
+      ]
+    },
+    "_id": "place_008",
+    "synthetic": true
+  },
+  {
+    "name": "Mont Kiara (bus hub, sample)",
+    "type": "lrt_mrt",
+    "area": "Mont Kiara",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.652,
+        3.172
+      ]
+    },
+    "_id": "place_009",
+    "synthetic": true
+  },
+  {
+    "name": "Mont Kiara Community School (sample)",
+    "type": "school",
+    "area": "Mont Kiara",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.65,
+        3.174492
+      ]
+    },
+    "_id": "place_010",
+    "synthetic": true
+  },
+  {
+    "name": "Mont Kiara Medical Centre (sample)",
+    "type": "hospital",
+    "area": "Mont Kiara",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.647538,
+        3.163247
+      ]
+    },
+    "_id": "place_011",
+    "synthetic": true
+  },
+  {
+    "name": "Mont Kiara Mall (sample)",
+    "type": "mall",
+    "area": "Mont Kiara",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.654675,
+        3.167305
+      ]
+    },
+    "_id": "place_012",
+    "synthetic": true
+  },
+  {
+    "name": "Sri Hartamas (bus hub, sample)",
+    "type": "lrt_mrt",
+    "area": "Sri Hartamas",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.651,
+        3.164
+      ]
+    },
+    "_id": "place_013",
+    "synthetic": true
+  },
+  {
+    "name": "Sri Hartamas Community School (sample)",
+    "type": "school",
+    "area": "Sri Hartamas",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.65,
+        3.166492
+      ]
+    },
+    "_id": "place_014",
+    "synthetic": true
+  },
+  {
+    "name": "Sri Hartamas Medical Centre (sample)",
+    "type": "hospital",
+    "area": "Sri Hartamas",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.647538,
+        3.155247
+      ]
+    },
+    "_id": "place_015",
+    "synthetic": true
+  },
+  {
+    "name": "Sri Hartamas Mall (sample)",
+    "type": "mall",
+    "area": "Sri Hartamas",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.654675,
+        3.159305
+      ]
+    },
+    "_id": "place_016",
+    "synthetic": true
+  },
+  {
+    "name": "Taman Connaught MRT",
+    "type": "lrt_mrt",
+    "area": "Cheras",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.736,
+        3.079
+      ]
+    },
+    "_id": "place_017",
+    "synthetic": true
+  },
+  {
+    "name": "Cheras Community School (sample)",
+    "type": "school",
+    "area": "Cheras",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.727,
+        3.091492
+      ]
+    },
+    "_id": "place_018",
+    "synthetic": true
+  },
+  {
+    "name": "Cheras Medical Centre (sample)",
+    "type": "hospital",
+    "area": "Cheras",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.724539,
+        3.080247
+      ]
+    },
+    "_id": "place_019",
+    "synthetic": true
+  },
+  {
+    "name": "Cheras Mall (sample)",
+    "type": "mall",
+    "area": "Cheras",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.731675,
+        3.084305
+      ]
+    },
+    "_id": "place_020",
+    "synthetic": true
+  },
+  {
+    "name": "KLCC LRT",
+    "type": "lrt_mrt",
+    "area": "KLCC",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.7135,
+        3.159
+      ]
+    },
+    "_id": "place_021",
+    "synthetic": true
+  },
+  {
+    "name": "KLCC Community School (sample)",
+    "type": "school",
+    "area": "KLCC",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.712,
+        3.161492
+      ]
+    },
+    "_id": "place_022",
+    "synthetic": true
+  },
+  {
+    "name": "KLCC Medical Centre (sample)",
+    "type": "hospital",
+    "area": "KLCC",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.709538,
+        3.150247
+      ]
+    },
+    "_id": "place_023",
+    "synthetic": true
+  },
+  {
+    "name": "KLCC Mall (sample)",
+    "type": "mall",
+    "area": "KLCC",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.716675,
+        3.154305
+      ]
+    },
+    "_id": "place_024",
+    "synthetic": true
+  },
+  {
+    "name": "TTDI MRT",
+    "type": "lrt_mrt",
+    "area": "TTDI",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.63,
+        3.136
+      ]
+    },
+    "_id": "place_025",
+    "synthetic": true
+  },
+  {
+    "name": "TTDI Community School (sample)",
+    "type": "school",
+    "area": "TTDI",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.63,
+        3.144492
+      ]
+    },
+    "_id": "place_026",
+    "synthetic": true
+  },
+  {
+    "name": "TTDI Medical Centre (sample)",
+    "type": "hospital",
+    "area": "TTDI",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.627538,
+        3.133247
+      ]
+    },
+    "_id": "place_027",
+    "synthetic": true
+  },
+  {
+    "name": "TTDI Mall (sample)",
+    "type": "mall",
+    "area": "TTDI",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.634675,
+        3.137305
+      ]
+    },
+    "_id": "place_028",
+    "synthetic": true
+  },
+  {
+    "name": "Titiwangsa LRT",
+    "type": "lrt_mrt",
+    "area": "Titiwangsa",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.6955,
+        3.1735
+      ]
+    },
+    "_id": "place_029",
+    "synthetic": true
+  },
+  {
+    "name": "Titiwangsa Community School (sample)",
+    "type": "school",
+    "area": "Titiwangsa",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.704,
+        3.184492
+      ]
+    },
+    "_id": "place_030",
+    "synthetic": true
+  },
+  {
+    "name": "Titiwangsa Medical Centre (sample)",
+    "type": "hospital",
+    "area": "Titiwangsa",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.701538,
+        3.173247
+      ]
+    },
+    "_id": "place_031",
+    "synthetic": true
+  },
+  {
+    "name": "Titiwangsa Mall (sample)",
+    "type": "mall",
+    "area": "Titiwangsa",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        101.708675,
+        3.177305
+      ]
+    },
+    "_id": "place_032",
+    "synthetic": true
+  }
+]

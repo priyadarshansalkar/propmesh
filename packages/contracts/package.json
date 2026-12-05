@@ -1,0 +1,14 @@
+{
+  "name": "@propmesh/contracts",
+  "version": "0.3.0",
+  "private": true,
+  "exports": {
+    "./chat": "./src/chat.ts"
+  },
+  "dependencies": {
+    "zod": "4.6.7"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  }
+}
