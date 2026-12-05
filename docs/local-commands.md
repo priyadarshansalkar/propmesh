@@ -4,21 +4,26 @@ Run from the repository root with Node 24.
 
 ```bash
 npm run setup:local
-cp .env.example .env.local   # only if you need to recreate it
 docker compose up -d mongo
 npm run seed:local -- --dry-run
 npm run dev
 ```
 
+Next.js loads `.env.local` from the repository root. Set `APP_ALLOWED_ORIGINS=http://localhost:3000` for local guest sessions if your existing file lists the old portal ports. Renter, agent, API, health checks, and WhatsApp share port 3000. See the [Vercel deployment guide](deployment.md).
+
 Validation and tests:
 
 ```bash
 npm run test:api
+npm run verify
+npm run test:smoke
 npm run seed:test
 npm run check
 ```
 
-`check` runs prework validation, seed validation/tests, workspace typechecks, and lint. It does not contact OpenAI, WhatsApp, or paid services.
+`verify` builds and checks the unified app and shared contracts. `test:smoke` starts that production build on loopback port 3199 with synthetic configuration. It checks both portals, a property detail page, CSS and images, API responses, and the WhatsApp verification route. Use `npm start` to serve the production build on port 3000.
+
+`check` runs prework validation, seed validation/tests, typechecks, and lint.
 
 ## Safely removing a local test user
 

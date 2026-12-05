@@ -1,5 +1,5 @@
-import { createOpenAIRunner } from "../apps/api/src/ai/openai-runner.ts";
-import type { AgentContext, AgentLogger } from "../apps/api/src/ai/types.ts";
+import { createOpenAIRunner } from "../src/ai/openai-runner.ts";
+import type { AgentContext, AgentLogger } from "../src/ai/types.ts";
 
 const [persona = "renter", ...messageParts] = process.argv.slice(2);
 const message = messageParts.join(" ").trim();

@@ -27,7 +27,7 @@ The [route registry](../packages/contracts/src/routes.ts) is the exact HTTP map.
 - Viewing creation requires explicit interest, consent and an idempotency key. A guest without verification remains pending. Console actions require a current revision and are recoverably idempotent using the scoped viewing reference, action and expected revision.
 - The Meta GET challenge validates its token and returns plain challenge text. The POST consumes bounded raw bytes, authenticates the raw signature before parsing, validates the receiving number and normalizes supported events in the API. Acknowledge valid events only after durable acceptance or a known duplicate. Return a retryable 5xx on persistence failure. No live WhatsApp processing without a durable worker.
 
-Portal rewrites forward relative `/api` calls to the configured origin. Health, readiness, and direct Meta webhook remain API-only paths.
+Both portals send relative `/api` requests directly to the handlers in the same Next.js app. Health, readiness, and the signed Meta webhook remain server routes.
 
 ## F02.1 presentation and concurrency
 
@@ -39,4 +39,4 @@ Viewing create and propose use 30-minute UTC grid starts. Confirmation with stal
 
 STOP is processed before AI, including before durable ordinary work is queued. Persist opt-out and advance the fence before acknowledging; suppress old work and action claims across sessions and re-engagement. The action consumer distinguishes in-progress, completed replay and stale results. Workers must fence publication and recheck before final dispatch. WA remains inbound-session-only with no proactive templates.
 
-The 41 method assignments, port 3001 API target, renter port 5173 and agent port 5174 are preserved. Hosted API origin remains environment-driven.
+The 41 method assignments describe the frozen design. The implemented routes share port 3000 locally and one project origin on Vercel. See the [deployment guide](deployment.md).

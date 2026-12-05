@@ -5,26 +5,27 @@
   "engines": {
     "node": ">=24 <25"
   },
+  "overrides": {
+    "openai": { "zod": "$zod" }
+  },
   "workspaces": [
-    "apps/*",
     "packages/*"
   ],
   "scripts": {
     "prework:validate": "node scripts/validate-prework.mjs",
     "setup:local": "bash scripts/setup-local.sh",
     "check": "node scripts/check.mjs",
-    "test:api": "vitest run apps/api/src",
+    "test:api": "vitest run src/app/api src/app/webhook src/app/probes.test.ts src/ai src/channels src/domain src/infrastructure",
     "test:watch": "vitest",
     "simulate": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/simulate.ts",
     "seed:validate": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/seed/cli.ts validate",
-    "dev:renter": "npm run dev -w @propmesh/renter",
-    "dev:agent": "npm run dev -w @propmesh/agent",
-    "dev:api": "npm run dev -w @propmesh/api",
-    "dev": "concurrently --kill-others --names renter,agent,api \"npm run dev:renter\" \"npm run dev:agent\" \"npm run dev:api\"",
-    "typecheck": "npm run typecheck --workspaces --if-present",
-    "lint": "npm run lint --workspaces --if-present",
-    "test": "npm run test --workspaces --if-present",
-    "build": "npm run build --workspaces --if-present",
+    "dev": "next dev",
+    "start": "next start",
+    "typecheck": "next typegen && tsc --noEmit && npm run typecheck --workspaces --if-present",
+    "lint": "eslint src",
+    "test": "vitest run src packages",
+    "test:smoke": "node scripts/smoke.mjs",
+    "build": "next build",
     "verify": "npm run typecheck && npm run lint && npm test && npm run build",
     "seed:mocks": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/seed/cli.ts mocks",
     "seed:local": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/seed/cli.ts local",
@@ -38,14 +39,28 @@
     "images:generate": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/seed/cli.ts images",
     "mongo:unset": "node scripts/mongo-unset.mjs"
   },
+  "dependencies": {
+    "@propmesh/contracts": "0.4.0",
+    "@propmesh/design-tokens": "0.3.0",
+    "@propmesh/ui": "0.3.0",
+    "lucide-react": "0.468.0",
+    "mongodb": "6.21.0",
+    "next": "16.5.0",
+    "openai": "4.104.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "server-only": "0.0.1",
+    "zod": "4.6.7"
+  },
   "devDependencies": {
     "@playwright/test": "1.56.1",
+    "@tailwindcss/postcss": "4.1.18",
     "@types/node": "24.10.1",
     "@types/react": "19.2.7",
     "@types/react-dom": "19.2.3",
-    "concurrently": "9.2.5",
     "eslint": "9.39.1",
     "eslint-config-next": "16.5.0",
+    "tailwindcss": "4.1.18",
     "typescript": "5.9.3",
     "vitest": "5.1.2"
   }

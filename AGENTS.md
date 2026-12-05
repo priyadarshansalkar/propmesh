@@ -8,6 +8,6 @@ Scope: UC1–UC3, English only, KL city residential rentals (apartments/landed).
 - React bottom chat, manual filters sync, mobile keyboard/safe area, accessible reduced motion, no heavy animation libs. Two portals share design tokens, contracts and approved common UI primitives only; use sanitized mocks before API.
 - At task completion: summarize diff, tests/pass counts, unresolved risks, next dependency. Lead approves contract changes and release. No scope creep.
 
-- v3.0: all three apps Next.js App Router, Node.js runtime for API. Read docs/nextjs-foundation.md before scaffold. Only API imports server infrastructure; no direct DB or AI from UI Server Components or Server Actions. Do not cache personalized responses or private media. Keep existing API paths and collection names. Vitest plus HTTP integration and native Playwright.
+- The repository root is the single Next.js app. `src/app/(renter)` owns renter pages and `src/app/agent` owns agent pages. API, probes and webhook handlers live under `src/app` and use the Node.js runtime. Only API-side code imports server infrastructure. Do not cache personalized responses or private media. Keep existing API paths and collection names. Use Vitest and production HTTP smoke tests.
 
-- Local app ports: renter 5173, agent 5174, API 3001. Hosted portals use their environment-specific API_ORIGIN.
+- Local app port is 3000. Both portals use same-origin `/api` requests. See [deployment](docs/deployment.md) and [local commands](docs/local-commands.md).

@@ -1,4 +1,6 @@
-# Next.js foundation — authoritative v3.0
+# Next.js foundation — historical v3.0 scaffold
+
+The [current deployment guide](deployment.md) supersedes the three-app layout and separate ports below.
 Decision: preserve three independently deployed workspaces (`@propmesh/renter`, `@propmesh/agent`, `@propmesh/api`) on Next.js App Router, Node 24, npm workspaces. This is a framework migration, not a redesign or an extra fourth app. If a working tree already exists, commit/backup and inventory it before migrating on dev; preserve working domain code, seed IDs, API shape and tests. Never overwrite local secrets or existing files via blind copy.
 
 ## F01 scaffolding checklist

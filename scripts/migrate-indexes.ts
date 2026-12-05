@@ -1,5 +1,5 @@
 import { MongoClient, type IndexDescription } from "mongodb";
-import { indexPlan } from "../apps/api/src/infrastructure/indexes.ts";
+import { indexPlan } from "../src/infrastructure/indexes.ts";
 
 const args = new Set(process.argv.slice(2));
 const uri = process.env.MONGODB_URI;

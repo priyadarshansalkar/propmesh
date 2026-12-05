@@ -1,4 +1,7 @@
 # WSL setup
+The active project uses one Next.js app on port 3000 and MongoDB in Compose. Follow [local commands](local-commands.md) for the current setup. The original three-workspace setup below is retained as historical context.
+
+## Historical foundation setup
 Use existing Ubuntu 24.04, Node24 via nvm, git, Codex, Vercel, Podman compose. `cd ~/projects/propmesh`; `podman-compose up -d`; set .env.local with local REST token `local_dev_token` (only local). Do not use this token in cloud. Native Chromium: after F01 installs @playwright/test, `npx playwright install --with-deps chromium`; `npx playwright --version`; no additional browser container. If sudo dependencies blocked tell lead. No `npm ci` until F01 creates lockfile. `node scripts/validate-prework.mjs` works now. F01 scripts: dev:renter, dev:agent, dev:api, dev, typecheck, test, build; F04 E2E; F03 seed scripts. Install packages after verifying current versions; use root lockfile and Node24. Don't run external installs from archived instructions.
 Refs: https://playwright.dev/docs/intro ; https://playwright.dev/docs/browsers ; https://developers.openai.com/plugins/concepts/skills .
 
