@@ -35,9 +35,9 @@ export class MongoWhatsAppOutbox implements WhatsAppOutboxPort {
     }
   }
 
-  async markSending(idempotencyKey: string) { await this.indexes; const result = await (await this.collection).findOneAndUpdate({ _id: idempotencyKey, status: "pending" }, { $set: { status: "sending" }, $inc: { attempts: 1 } }, { returnDocument: "after" }); return result !== null; }
-  async markSent(idempotencyKey: string, providerMessageId: string) { await this.indexes; await (await this.collection).updateOne({ _id: idempotencyKey, status: "sending" }, { $set: { status: "sent", providerMessageId, sentAt: new Date() } }); }
-  async markDeferred(idempotencyKey: string) { await this.indexes; await (await this.collection).updateOne({ _id: idempotencyKey, status: { $in: ["pending", "sending"] } }, { $set: { status: "deferred_window_closed" } }); }
-  async markFailed(idempotencyKey: string, errorCode: string) { await this.indexes; await (await this.collection).updateOne({ _id: idempotencyKey, status: { $in: ["pending", "sending"] } }, { $set: { status: "failed", lastError: errorCode } }); }
-  async listPending(limit = 20) { await this.indexes; return (await this.collection).find({ status: "pending" }).sort({ createdAt: 1 }).limit(limit).toArray(); }
+  async markSending(idempotencyKey: string) { const result = await (await this.readyCollection()).findOneAndUpdate({ _id: idempotencyKey, status: "pending" }, { $set: { status: "sending" }, $inc: { attempts: 1 } }, { returnDocument: "after" }); return result !== null; }
+  async markSent(idempotencyKey: string, providerMessageId: string) { await (await this.readyCollection()).updateOne({ _id: idempotencyKey, status: "sending" }, { $set: { status: "sent", providerMessageId, sentAt: new Date() } }); }
+  async markDeferred(idempotencyKey: string) { await (await this.readyCollection()).updateOne({ _id: idempotencyKey, status: { $in: ["pending", "sending"] } }, { $set: { status: "deferred_window_closed" } }); }
+  async markFailed(idempotencyKey: string, errorCode: string) { await (await this.readyCollection()).updateOne({ _id: idempotencyKey, status: { $in: ["pending", "sending"] } }, { $set: { status: "failed", lastError: errorCode } }); }
+  async listPending(limit = 20) { return (await this.readyCollection()).find({ status: "pending" }).sort({ createdAt: 1 }).limit(limit).toArray(); }
 }
