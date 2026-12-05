@@ -1,0 +1,26 @@
+import { z } from "zod";
+
+const id = (prefix: string) => z.string().regex(new RegExp(`^${prefix}_[A-Za-z0-9_-]{1,80}$`));
+export const UserId = id("usr");
+export const PropertyId = id("prop");
+export const SlotId = id("slot");
+export const ViewingId = id("view");
+export const AgentId = UserId;
+
+export const Criteria = z.strictObject({ areas: z.array(z.string().min(1).max(80)).max(10), budgetMax: z.number().int().positive().max(100000).nullable(), bedrooms: z.number().int().min(0).max(20).nullable(), parking: z.boolean().nullable(), petFriendly: z.boolean().nullable(), furnished: z.string().max(40).nullable(), moveInBy: z.iso.date().nullable() });
+export const User = z.strictObject({ _id: UserId, role: z.enum(["renter", "agent"]), name: z.string().min(1).max(160), waId: z.string().regex(/^[0-9]+$/), languages: z.array(z.string().max(20)).max(5), status: z.enum(["active", "blocked"]), assignedAgentId: AgentId.nullable(), renterProfile: z.strictObject({ criteria: Criteria, leadStatus: z.enum(["cold", "warm", "hot"]) }).nullable(), agentProfile: z.strictObject({ agency: z.string().max(160), areas: z.array(z.string().max(80)).max(20), isDefaultBroker: z.boolean() }).nullable(), optedOut: z.boolean() });
+export const GeoPoint = z.strictObject({ type: z.literal("Point"), coordinates: z.tuple([z.number(), z.number()]) });
+export const Property = z.strictObject({ _id: PropertyId, listingAgentId: AgentId, title: z.string().max(160), city: z.string().max(80), area: z.string().max(80), address: z.string().max(300), location: GeoPoint, rentMyr: z.number().int().positive(), bedrooms: z.number().int().nonnegative(), bathrooms: z.number().int().nonnegative(), sizeSqft: z.number().int().positive().nullable(), furnished: z.string().max(40).nullable(), petFriendly: z.boolean().nullable(), parkingBays: z.number().int().nonnegative().nullable(), amenities: z.array(z.string().max(80)).max(30), nearbyTransit: z.array(z.string().max(120)).max(20), availableFrom: z.iso.date().nullable(), status: z.enum(["available", "reserved", "rented"]), sharing: z.strictObject({ network: z.boolean() }), photos: z.array(z.string().max(160)).max(20), description: z.string().max(4000), viewingWindows: z.array(z.strictObject({ day: z.number().int().min(0).max(6), from: z.string().regex(/^([01][0-9]|2[0-3]):[0-5][0-9]$/), to: z.string().regex(/^([01][0-9]|2[0-3]):[0-5][0-9]$/) })).max(7), slotMinutes: z.literal(60) });
+export const NetworkLink = z.strictObject({ _id: z.string().regex(/^link_[A-Za-z0-9_-]{1,80}$/), pairKey: z.string().min(3).max(180), agentIds: z.tuple([AgentId, AgentId]), status: z.enum(["approved", "pending", "revoked"]), approvals: z.array(z.strictObject({ agentId: AgentId, status: z.enum(["approved", "declined"]), decidedAt: z.date().nullable() })).max(2) });
+export const ViewingSlot = z.strictObject({ _id: SlotId, propertyId: PropertyId, agentId: AgentId, start: z.date(), end: z.date(), status: z.enum(["open", "booked"]), bookedViewingId: ViewingId.nullable(), expireAt: z.date() });
+export const Viewing = z.strictObject({ _id: ViewingId, propertyId: PropertyId, renterId: UserId, slotId: SlotId.nullable(), start: z.date(), end: z.date(), listingSource: z.enum(["own", "network"]), status: z.enum(["requested", "confirmed", "declined", "cancelled", "completed", "no_show", "handed_off"]), approvals: z.array(z.strictObject({ agentId: AgentId, status: z.enum(["pending", "accepted", "declined"]), decidedAt: z.date().nullable() })).max(2), declineReason: z.string().max(80).nullable(), relaxedMatch: z.boolean(), rescheduleCount: z.number().int().nonnegative(), reminderSentAt: z.date().nullable(), requestedAt: z.date() });
+export const Conversation = z.strictObject({ _id: z.string().regex(/^conv_[A-Za-z0-9_-]{1,80}$/), waId: z.string().regex(/^[0-9]+$/), userId: UserId.nullable(), role: z.enum(["renter", "agent", "unknown"]), lastInboundAt: z.date().nullable(), lastOutboundAt: z.date().nullable(), state: z.string().max(80) });
+export const Message = z.strictObject({ _id: z.string().regex(/^msg_[A-Za-z0-9_-]{1,80}$/), conversationId: Conversation.shape._id, direction: z.enum(["inbound", "outbound"]), waMessageId: z.string().max(256).nullable(), type: z.string().max(40), text: z.string().max(4000).nullable(), toolNames: z.array(z.string().max(80)).max(20), latencyMs: z.number().int().nonnegative().nullable(), createdAt: z.date() });
+export const ProcessedEvent = z.strictObject({ _id: z.string().regex(/^event_[A-Za-z0-9_-]{1,80}$/), waMessageId: z.string().max(256), createdAt: z.date() });
+export const RateLimit = z.strictObject({ _id: z.string().regex(/^rate_[A-Za-z0-9_-]{1,160}$/), key: z.string().max(180), count: z.number().int().positive(), expiresAt: z.date() });
+export const AuditLog = z.strictObject({ _id: z.string().regex(/^audit_[A-Za-z0-9_-]{1,80}$/), actorId: UserId.nullable(), actorRole: z.enum(["renter", "agent", "system"]), action: z.string().max(120), entityType: z.string().max(80), entityId: z.string().max(160), payload: z.record(z.string(), z.unknown()), at: z.date() });
+
+export type User = z.output<typeof User>;
+export type Property = z.output<typeof Property>;
+export type ViewingSlot = z.output<typeof ViewingSlot>;
+export type Viewing = z.output<typeof Viewing>;

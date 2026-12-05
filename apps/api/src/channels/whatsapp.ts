@@ -15,11 +15,28 @@ export type WhatsAppInboxRecord = Readonly<{
   message: InboundWhatsAppMessage;
   receivedAt: Date;
   status: "received" | "processing" | "done" | "failed";
+  attempts: number;
+  lockedUntil: Date | null;
+  lastError: string | null;
+  processedAt?: Date;
 }>;
 
 export interface WhatsAppInboxPort {
   acceptOnce(record: WhatsAppInboxRecord): Promise<"accepted" | "duplicate">;
   markStatus(providerMessageId: string, status: WhatsAppInboxRecord["status"]): Promise<void>;
+  claimDue(now: Date, lockUntil: Date, maxAttempts: number): Promise<WhatsAppInboxRecord | null>;
+  recoverDue(now: Date, maxAttempts: number): Promise<readonly WhatsAppInboxRecord[]>;
+}
+
+export type WhatsAppOutboundPayload = Readonly<{ kind: "text"; text: string } | { kind: "reply_buttons"; text: string; buttons: readonly { id: string; title: string }[] }>;
+export type WhatsAppOutboxRecord = Readonly<{ idempotencyKey: string; recipient: string; payload: WhatsAppOutboundPayload; status: "pending" | "sending" | "sent" | "deferred_window_closed" | "failed"; attempts: number; providerMessageId?: string; lastError: string | null; createdAt: Date; sentAt?: Date }>;
+
+export interface WhatsAppOutboxPort {
+  enqueueOnce(record: WhatsAppOutboxRecord): Promise<"created" | "duplicate">;
+  markSending(idempotencyKey: string): Promise<boolean>;
+  markSent(idempotencyKey: string, providerMessageId: string): Promise<void>;
+  markDeferred(idempotencyKey: string): Promise<void>;
+  markFailed(idempotencyKey: string, errorCode: string): Promise<void>;
 }
 
 export type WhatsAppProcessor = (message: InboundWhatsAppMessage) => Promise<void>;

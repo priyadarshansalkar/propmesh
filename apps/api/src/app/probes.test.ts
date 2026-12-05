@@ -1,11 +1,14 @@
 import { beforeEach, describe, expect, it, vi } from "vitest";
+vi.mock("server-only", () => ({}));
 import { GET as health } from "./health/route";
 import { GET as ready } from "./ready/route";
 import { pingDatabase } from "../infrastructure/mongo";
+import { readServerConfig } from "../infrastructure/env";
 
 vi.mock("../infrastructure/mongo", () => ({ pingDatabase: vi.fn() }));
+vi.mock("../infrastructure/env", () => ({ readServerConfig: vi.fn() }));
 
-beforeEach(() => vi.resetAllMocks());
+beforeEach(() => { vi.resetAllMocks(); vi.mocked(readServerConfig).mockReturnValue({} as never); });
 
 describe("API probes", () => {
   it("reports liveness independently of database access", async () => {

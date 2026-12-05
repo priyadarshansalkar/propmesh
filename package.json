@@ -11,6 +11,10 @@
   ],
   "scripts": {
     "prework:validate": "node scripts/validate-prework.mjs",
+    "setup:local": "bash scripts/setup-local.sh",
+    "check": "node scripts/check.mjs",
+    "test:api": "vitest run apps/api/src",
+    "test:watch": "vitest",
     "seed:validate": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/seed/cli.ts validate",
     "dev:renter": "npm run dev -w @propmesh/renter",
     "dev:agent": "npm run dev -w @propmesh/agent",
@@ -29,7 +33,8 @@
     "seed:integration": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/seed/cli.ts integration",
     "seed:test": "vitest run scripts/seed",
     "seed:typecheck": "tsc -p scripts/seed/tsconfig.json",
-    "images:generate": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/seed/cli.ts images"
+    "images:generate": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/seed/cli.ts images",
+    "mongo:unset": "node scripts/mongo-unset.mjs"
   },
   "devDependencies": {
     "@playwright/test": "1.56.1",

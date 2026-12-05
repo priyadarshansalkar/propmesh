@@ -35,6 +35,20 @@ export class MongoWhatsAppInbox implements WhatsAppInboxPort {
   async markStatus(providerMessageId: string, status: WhatsAppInboxRecord["status"]): Promise<void> {
     await this.indexes;
     const collection = await this.collection;
-    await collection.updateOne({ _id: providerMessageId }, { $set: { status } });
+    await collection.updateOne({ _id: providerMessageId }, { $set: { status, ...(status === "done" ? { processedAt: new Date() } : {}) } });
+  }
+
+  async claimDue(now: Date, lockUntil: Date, maxAttempts: number): Promise<WhatsAppInboxRecord | null> {
+    await this.indexes;
+    const collection = await this.collection;
+    const result = await collection.findOneAndUpdate({ status: { $in: ["received", "processing"] }, $or: [{ lockedUntil: null }, { lockedUntil: { $lte: now } }], attempts: { $lt: maxAttempts } }, { $set: { status: "processing", lockedUntil: lockUntil }, $inc: { attempts: 1 } }, { sort: { receivedAt: 1 }, returnDocument: "after" });
+    return result ?? null;
+  }
+
+  async recoverDue(now: Date, maxAttempts: number): Promise<readonly WhatsAppInboxRecord[]> {
+    await this.indexes;
+    const collection = await this.collection;
+    await collection.updateMany({ status: "processing", lockedUntil: { $lte: now }, attempts: { $gte: maxAttempts } }, { $set: { status: "failed", lastError: "retry_limit" } });
+    return collection.find({ status: { $in: ["received", "processing"] }, $or: [{ lockedUntil: null }, { lockedUntil: { $lte: now } }], attempts: { $lt: maxAttempts } }).sort({ receivedAt: 1 }).limit(50).toArray();
   }
 }
