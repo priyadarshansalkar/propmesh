@@ -1,0 +1,122 @@
+{
+  "status": "blocked",
+  "reason": "AUDIT_MONGODB_URI is absent. Atlas was not contacted.",
+  "database": "housing_agent",
+  "observedCollections": null,
+  "proposedCollections": [
+    {
+      "name": "brokers",
+      "scope": "current",
+      "documentedFields": "_id,name,languages,office_hours; sender mapping external",
+      "documentedIndexes": "unique _id"
+    },
+    {
+      "name": "listings",
+      "scope": "current",
+      "documentedFields": "_id numeric,broker_id,share,city,transaction,property_type,subtype,area,beds,baths,rent,furnished,facing,floor,main_road_m,location GeoJSON,status,available_from,photos[],quality,address_hidden",
+      "documentedIndexes": "broker_id/status/area/beds/rent; share/status/area/beds/rent; location 2dsphere"
+    },
+    {
+      "name": "areas",
+      "scope": "current",
+      "documentedFields": "name,aliases,center,nearby",
+      "documentedIndexes": "unique name"
+    },
+    {
+      "name": "places",
+      "scope": "current",
+      "documentedFields": "_id,name,type,area,location",
+      "documentedIndexes": "unique _id; area/type; 2dsphere"
+    },
+    {
+      "name": "contacts",
+      "scope": "current",
+      "documentedFields": "_id,broker_id,identities{wa_id?,phone_verified,web_vids},personas,consent,delete_after?",
+      "documentedIndexes": "partial unique broker_id/identities.wa_id; broker_id/identities.web_vids; TTL only approved retention"
+    },
+    {
+      "name": "requests",
+      "scope": "current",
+      "documentedFields": "_id,broker_id,contact_id,persona,status,filters,must_have,nice_to_have,lead_score{value,band,reasons},shown,interview,listing_id?,alert,session_ids,revision",
+      "documentedIndexes": "broker_id/contact_id/status; broker_id/persona/status/filters.area"
+    },
+    {
+      "name": "sessions",
+      "scope": "current",
+      "documentedFields": "_id,broker_id,contact_id,channel,request_ids,link_type,turns,ai_calls,summary,started_at,ended_at",
+      "documentedIndexes": "broker_id/contact_id/started_at"
+    },
+    {
+      "name": "messages",
+      "scope": "current",
+      "documentedFields": "_id,broker_id,session_id,contact_id,channel_msg_id,dir,kind,masked text,at,superseded,delete_after",
+      "documentedIndexes": "unique scoped channel_msg_id; session_id/at; TTL delete_after"
+    },
+    {
+      "name": "share_requests",
+      "scope": "current",
+      "documentedFields": "_id,renter_broker_id,listing_broker_id,listing_id,request_id,session_id,revision,approvals,status,expires_at",
+      "documentedIndexes": "unique renter_broker_id/request_id/revision/listing_id; actor participation indexes"
+    },
+    {
+      "name": "viewings",
+      "scope": "current",
+      "documentedFields": "_id,broker_id,contact_id,request_id,listing_id,preferred_day/time,status,verification,owner_availability,revision,idempotency_key",
+      "documentedIndexes": "unique broker/request/idempotency_key; broker/status/time; exclusive active slot if applicable"
+    },
+    {
+      "name": "audit_log",
+      "scope": "current",
+      "documentedFields": "at,actor,action,tool,refs,reason,correlation_id",
+      "documentedIndexes": "refs.request/at; refs.session/at; scoped broker"
+    },
+    {
+      "name": "notifications",
+      "scope": "current",
+      "documentedFields": "_id,broker_id,event_key,type,entity_id,created_at,read_at",
+      "documentedIndexes": "unique broker/event_key; broker/read_at/created_at"
+    },
+    {
+      "name": "seed_deployments",
+      "scope": "current",
+      "documentedFields": "dataset,version,environment,checksum,status,counts,applied_at",
+      "documentedIndexes": "unique dataset/version/environment"
+    },
+    {
+      "name": "otp_challenges",
+      "scope": "provider_only",
+      "documentedFields": "challenge_id,contact_id,digest,expiry,attempt_count,consumed_at",
+      "documentedIndexes": "unique challenge_id; TTL expiry"
+    },
+    {
+      "name": "service_providers",
+      "scope": "later_phase",
+      "documentedFields": null,
+      "documentedIndexes": null
+    },
+    {
+      "name": "service_requests",
+      "scope": "later_phase",
+      "documentedFields": null,
+      "documentedIndexes": null
+    },
+    {
+      "name": "service_quotes",
+      "scope": "later_phase",
+      "documentedFields": null,
+      "documentedIndexes": null
+    },
+    {
+      "name": "service_jobs",
+      "scope": "later_phase",
+      "documentedFields": null,
+      "documentedIndexes": null
+    },
+    {
+      "name": "service_reviews",
+      "scope": "later_phase",
+      "documentedFields": null,
+      "documentedIndexes": null
+    }
+  ]
+}

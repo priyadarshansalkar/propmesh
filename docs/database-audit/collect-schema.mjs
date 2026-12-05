@@ -26,7 +26,7 @@ function bsonType(value) {
     : prototype.constructor.name;
 }
 
-export function summarize(documents) {
+export async function summarize(documents) {
   const fields = new Map();
   const observed = new Map();
   let truncated = false;
@@ -59,20 +59,22 @@ export function summarize(documents) {
     }
   }
 
-  for (const document of documents) {
+  let sampleSize = 0;
+  for await (const document of documents) {
+    sampleSize++;
     const seen = new Set();
     visit(document, "", 0, seen);
     for (const path of seen) observed.set(path, (observed.get(path) ?? 0) + 1);
   }
 
   return {
-    sampleSize: documents.length,
+    sampleSize,
     truncated,
     fields: [...fields].sort(([a], [b]) => a.localeCompare(b)).map(([path, types]) => ({
       path,
       types: [...types].sort(),
       documentsObserved: observed.get(path),
-      presence: observed.get(path) === documents.length ? "all_sampled" : "some_sampled",
+      presence: observed.get(path) === sampleSize ? "all_sampled" : "some_sampled",
     })),
   };
 }
@@ -124,6 +126,14 @@ async function collect(uri) {
     readPreference: "primary",
     retryReads: false,
     monitorCommands: false,
+    mongodbLogComponentSeverities: {
+      default: "off",
+      command: "off",
+      topology: "off",
+      serverSelection: "off",
+      connection: "off",
+      client: "off",
+    },
   });
   try {
     const db = client.db(databaseName);
@@ -140,7 +150,7 @@ async function collect(uri) {
           allowDiskUse: false,
         });
         try {
-          return summarize(await cursor.toArray());
+          return await summarize(cursor);
         } finally {
           await cursor.close();
         }

@@ -1,4 +1,6 @@
-# Developer handoff — after foundation is green
+# Developer handoff
+
+The contract owner approved F02 and F02.1 at the design level. Use the frozen [API contract v0.4.0](api-contract.md), [handler assignments](route-ownership.md), and [data model](data-model.md). The baseline has 41 HTTP method assignments and 22 named MongoDB collections. The [project status](open-items.md) lists pending production, integration, database and audit checks. Foundation dependencies and the lead's baseline publication still govern branch handoff.
 Each developer runs `git switch dev && git pull --ff-only origin dev`, then creates the assigned branch if it does not exist, or checks out their existing branch. Run `npm ci` after lead publishes the lockfile. Open Codex from repo root. Use the prompt for your role, then proceed one task at a time.
 
 | Role | Branch | Task files | Local entry |
