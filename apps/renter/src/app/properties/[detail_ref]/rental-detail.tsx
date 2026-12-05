@@ -2,12 +2,17 @@
 
 import Link from "next/link";
 import { ArrowLeft, BedDouble, MapPin } from "lucide-react";
-import { formatNumber, readRentalFilters, rentalSearchParams, type RentalQuery } from "../../../lib/rentals";
+import { formatNumber, readRentalFilters, rentalPhotoSource, rentalSearchParams, type RentalQuery } from "../../../lib/rentals";
 import { useRenterCatalog } from "../../../lib/renter-catalog";
 import { SaveRental, ShareRental } from "../../rental-actions";
+import { RentalGallery } from "../../rental-gallery";
 
 export function RentalDetail({ detailRef, query }: { detailRef: string; query: RentalQuery }) {
   const result = useRenterCatalog("renterDetail", `/api/renter/properties/${encodeURIComponent(detailRef)}`);
+  const photos = result.kind === "ready"
+    ? result.data.card.photo_refs.map((ref) => rentalPhotoSource(result.data.card.detail_ref, ref)).filter((src) => src !== null)
+    : [];
+  const cover = photos[0];
   const search = rentalSearchParams(readRentalFilters(query, typeof query.area === "string" ? [query.area.trim()] : []));
   return (
     <main className="rental-home market-detail">
@@ -24,12 +29,13 @@ export function RentalDetail({ detailRef, query }: { detailRef: string; query: R
               </div>
               <div className="market-detail-actions"><ShareRental /><SaveRental reference={detailRef} /></div>
             </div>
+            {cover && <RentalGallery cover={cover} photos={photos} />}
             <div className="market-detail-layout">
               <div>
                 <section className="market-detail-section" aria-labelledby="overview">
                   <h2 id="overview">Property overview</h2>
                   <p><BedDouble aria-hidden="true" /> {result.data.card.beds} bedrooms</p>
-                  <p>No property photos available.</p>
+                  {!cover && <p>No property photos available.</p>}
                 </section>
                 {result.data.description && <section className="market-detail-section" aria-labelledby="about"><h2 id="about">About this property</h2><p>{result.data.description}</p></section>}
               </div>

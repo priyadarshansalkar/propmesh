@@ -1,5 +1,17 @@
 import { describe, expect, it } from "vitest";
 import { browseRentals, readRentalFilters } from "./rentals.fixture";
+import { rentalPhotoSource } from "./rentals";
+
+describe("rental photo source", () => {
+  it("keeps opaque references inside the same-origin photo route", () => {
+    expect(rentalPhotoSource("listing/a", "photo?b")).toBe("/api/renter/properties/listing%2Fa/photos/photo%3Fb");
+  });
+
+  it("does not generate a URL for missing photos or path navigation segments", () => {
+    expect(rentalPhotoSource("listing")).toBeNull();
+    expect(rentalPhotoSource("listing", "..")).toBeNull();
+  });
+});
 
 describe("rental browse", () => {
   it("combines neighbourhood, budget, property type and bedrooms", () => {

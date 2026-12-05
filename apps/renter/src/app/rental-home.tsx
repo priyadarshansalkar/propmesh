@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight, BedDouble, House, LayoutGrid, List, Map, MapPin, Search, SlidersHorizontal, X } from "lucide-react";
 import { Button } from "@propmesh/ui/button";
-import { formatNumber, readRentalFilters, rentalSearchParams, type RentalQuery } from "../lib/rentals";
+import { formatNumber, readRentalFilters, rentalPhotoSource, rentalSearchParams, type RentalQuery } from "../lib/rentals";
 import { AreaMap } from "./area-map";
 import { SaveRental } from "./rental-actions";
 import { useRenterCatalog } from "../lib/renter-catalog";
@@ -98,21 +98,25 @@ export function RentalHome({ queryParams }: { queryParams: RentalQuery }) {
           {filters.view === "map" && <AreaMap points={mapPoints} selected={filters.area ?? undefined} />}
           {catalog.kind === "loading" ? <p role="status">Loading rentals…</p> : catalog.kind !== "ready" ? <p role="alert">Rentals are temporarily unavailable.</p> : results.length ? (
             <div className={`market-grid market-grid-${filters.view}`}>
-              {results.map((listing) => (
-                <article key={listing.detail_ref} className="market-card" id={`rental-${listing.detail_ref}`}>
-                  <Link href={`/properties/${encodeURIComponent(listing.detail_ref)}?${query}`} className="market-card-link" aria-label={`View ${listing.title}`}>
-                    <div className="market-card-copy">
-                      <p className="market-card-price">RM {formatNumber(listing.rent)} <small>/ month</small></p>
-                      <h3>{listing.title}</h3>
-                      <p className="market-location"><MapPin size={15} aria-hidden="true" /> {listing.area}, Kuala Lumpur</p>
-                      <ul className="market-card-specs" aria-label="Property specifications">
-                        <li><BedDouble size={17} aria-hidden="true" /> {listing.beds} bedrooms</li>
-                      </ul>
-                    </div>
-                  </Link>
-                  <SaveRental reference={listing.detail_ref} />
-                </article>
-              ))}
+              {results.map((listing) => {
+                const photo = rentalPhotoSource(listing.detail_ref, listing.photo_refs[0]);
+                return (
+                  <article key={listing.detail_ref} className="market-card" id={`rental-${listing.detail_ref}`}>
+                    <Link href={`/properties/${encodeURIComponent(listing.detail_ref)}?${query}`} className="market-card-link" aria-label={`View ${listing.title}`}>
+                      {photo && <div className="market-card-image"><Image src={photo} alt="" fill unoptimized /></div>}
+                      <div className="market-card-copy">
+                        <p className="market-card-price">RM {formatNumber(listing.rent)} <small>/ month</small></p>
+                        <h3>{listing.title}</h3>
+                        <p className="market-location"><MapPin size={15} aria-hidden="true" /> {listing.area}, Kuala Lumpur</p>
+                        <ul className="market-card-specs" aria-label="Property specifications">
+                          <li><BedDouble size={17} aria-hidden="true" /> {listing.beds} bedrooms</li>
+                        </ul>
+                      </div>
+                    </Link>
+                    <SaveRental reference={listing.detail_ref} />
+                  </article>
+                );
+              })}
             </div>
           ) : <div className="rental-empty"><h3>No homes match these filters.</h3><p>Try another neighbourhood or a higher monthly budget.</p><a href="#search">Adjust filters <ArrowRight size={16} aria-hidden="true" /></a></div>}
         </div>

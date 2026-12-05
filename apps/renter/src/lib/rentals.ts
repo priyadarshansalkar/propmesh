@@ -1,8 +1,16 @@
 import { Filters } from "@propmesh/contracts/chat";
+import { routes } from "@propmesh/contracts/routes";
 import { z } from "zod";
 
 export const formatNumber = new Intl.NumberFormat("en-MY").format;
 export type RentalQuery = Record<string, string | string[] | undefined>;
+
+export function rentalPhotoSource(detailRef: string, photoRef?: string) {
+  if (!photoRef || !detailRef || [".", ".."].some((segment) => segment === detailRef || segment === photoRef)) return null;
+  return routes.renterPhoto.path
+    .replace("[detail_ref]", encodeURIComponent(detailRef))
+    .replace("[photo_ref]", encodeURIComponent(photoRef));
+}
 
 function queryInteger(value: RentalQuery[string], min: number, max: number) {
   if (typeof value !== "string" || !/^\d+$/.test(value)) return null;
