@@ -60,7 +60,8 @@
 .market-card-image img, .market-gallery img, .market-areas img { object-fit: cover; }
 .market-card-image img { transition: transform .3s ease; }
 .market-card-link:hover img { transform: scale(1.045); }
-.market-card-image span { position: absolute; left: .7rem; top: .75rem; background: #fff; padding: .28rem .48rem; border-radius: 6px; font-size: .68rem; font-weight: 700; }
+.market-photo-caption { display: inline-block; background: #fff; color: var(--navy); padding: .28rem .48rem; border-radius: 6px; font-size: .75rem; font-weight: 700; }
+.market-card-image > .market-photo-caption, .market-gallery > .market-photo-caption { position: absolute; left: .7rem; top: .75rem; }
 .market-card > .market-icon-button { position: absolute; top: .65rem; right: .65rem; border: 0; }
 .market-card-copy { padding: .9rem 1rem 1rem; }
 .market-card-price { font-size: 1.38rem; font-weight: 800; letter-spacing: -.035em; }

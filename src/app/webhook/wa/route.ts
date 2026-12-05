@@ -26,7 +26,6 @@ export function GET(request: Request) {
 export async function POST(request: Request) {
   let config;
   try { config = readWhatsAppConfig(); } catch { return Response.json({ error: "unavailable" }, { status: 503 }); }
-  try { processor ??= createDefaultWhatsAppInboundProcessor(); } catch { return Response.json({ error: "unavailable" }, { status: 503 }); }
   const length = Number(request.headers.get("content-length") ?? "0");
   if (length > maxBodyBytes) return Response.json({ error: "payload_too_large" }, { status: 413 });
   const raw = new Uint8Array(await request.arrayBuffer());
@@ -37,11 +36,29 @@ export async function POST(request: Request) {
   const normalized = normalizePayload(payload);
   if (!normalized || normalized.messages.length === 0) return new Response(null, { status: 200 });
   try {
+    const processMessage = (processor ??= createDefaultWhatsAppInboundProcessor());
     const store = (inbox ??= new MongoWhatsAppInbox());
     for (const message of normalized.messages) {
       const result = await store.acceptOnce({ providerMessageId: message.providerMessageId, receiverId: normalized.receiverId, message, receivedAt: new Date(), status: "received", attempts: 0, lockedUntil: null, lastError: null });
-      if (result === "accepted") void store.markStatus(message.providerMessageId, "processing").then(() => processor?.(message)).then(() => store.markStatus(message.providerMessageId, "done")).catch(async () => { await store.markStatus(message.providerMessageId, "failed"); console.error("whatsapp processing failed", { sender: masked(message.sender) }); });
+      if (result === "accepted") {
+        void store.markStatus(message.providerMessageId, "processing")
+          .then(() => processMessage(message))
+          .then(() => store.markStatus(message.providerMessageId, "done"))
+          .catch(async () => {
+            try {
+              await store.markStatus(message.providerMessageId, "failed");
+            } catch {
+              console.error("whatsapp failure status could not be saved");
+            }
+            console.error("whatsapp processing failed", { sender: masked(message.sender) });
+          });
+      }
     }
-  } catch { return Response.json({ error: "unavailable" }, { status: 503 }); }
+  } catch (error) {
+    console.error("whatsapp inbox operation failed", {
+      errorType: error instanceof Error ? error.name : "unknown",
+    });
+    return Response.json({ error: "unavailable" }, { status: 503 });
+  }
   return new Response(null, { status: 200 });
 }

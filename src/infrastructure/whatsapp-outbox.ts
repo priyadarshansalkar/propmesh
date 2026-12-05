@@ -6,25 +6,28 @@ import type { WhatsAppOutboxPort, WhatsAppOutboxRecord } from "../channels/whats
 type StoredOutbox = WhatsAppOutboxRecord & { _id: string; expireAt: Date };
 
 export class MongoWhatsAppOutbox implements WhatsAppOutboxPort {
-  private readonly collection: Promise<Collection<StoredOutbox>>;
-  private readonly indexes: Promise<void>;
+  private collection?: Promise<Collection<StoredOutbox>>;
 
-  constructor() {
-    this.collection = getDatabase().then((db) => db.collection<StoredOutbox>("whatsapp_outbox"));
-    this.indexes = this.ensureIndexes();
+  private readyCollection() {
+    this.collection ??= this.initialize().catch((error: unknown) => {
+      this.collection = undefined;
+      throw error;
+    });
+    return this.collection;
   }
 
-  private async ensureIndexes() {
-    const collection = await this.collection;
+  private async initialize() {
+    const collection = (await getDatabase()).collection<StoredOutbox>("whatsapp_outbox");
     await collection.createIndex({ idempotencyKey: 1 }, { unique: true });
     await collection.createIndex({ status: 1, createdAt: 1 });
     await collection.createIndex({ expireAt: 1 }, { expireAfterSeconds: 0 });
+    return collection;
   }
 
   async enqueueOnce(record: WhatsAppOutboxRecord): Promise<"created" | "duplicate"> {
-    await this.indexes;
+    const collection = await this.readyCollection();
     try {
-      await (await this.collection).insertOne({ ...record, _id: record.idempotencyKey, expireAt: new Date(record.createdAt.getTime() + 30 * 24 * 60 * 60 * 1000) });
+      await collection.insertOne({ ...record, _id: record.idempotencyKey, expireAt: new Date(record.createdAt.getTime() + 30 * 24 * 60 * 60 * 1000) });
       return "created";
     } catch (error) {
       if (error && typeof error === "object" && "code" in error && error.code === 11000) return "duplicate";
