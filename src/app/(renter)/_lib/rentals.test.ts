@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { browseRentals, readRentalFilters } from "./rentals.fixture";
-import { rentalPhotoSource } from "./rentals";
+import { rentalPhotoSource, rentalPhotoSources } from "./rentals";
 
 describe("rental photo source", () => {
   it("keeps opaque references inside the same-origin photo route", () => {
@@ -10,6 +10,14 @@ describe("rental photo source", () => {
   it("does not generate a URL for missing photos or path navigation segments", () => {
     expect(rentalPhotoSource("listing")).toBeNull();
     expect(rentalPhotoSource("listing", "..")).toBeNull();
+  });
+
+  it("keeps valid photos in listing order and leaves an empty list for the local fallback", () => {
+    expect(rentalPhotoSources("listing", ["..", "first", "second"])).toEqual([
+      "/api/renter/properties/listing/photos/first",
+      "/api/renter/properties/listing/photos/second",
+    ]);
+    expect(rentalPhotoSources("listing", [])).toEqual([]);
   });
 });
 

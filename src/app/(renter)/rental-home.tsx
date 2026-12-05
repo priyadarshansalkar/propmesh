@@ -4,9 +4,10 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight, BedDouble, House, LayoutGrid, List, Map, MapPin, Search, SlidersHorizontal, X } from "lucide-react";
 import { Button } from "@propmesh/ui/button";
-import { formatNumber, readRentalFilters, rentalPhotoSource, rentalSearchParams, type RentalQuery } from "./_lib/rentals";
+import { formatNumber, readRentalFilters, rentalPhotoSources, rentalSearchParams, type RentalQuery } from "./_lib/rentals";
 import { AreaMap } from "./area-map";
 import { SaveRental } from "./rental-actions";
+import { RentalPhoto } from "./rental-photo";
 import { useRenterCatalog } from "./_lib/renter-catalog";
 import { SearchHelp } from "./search-help";
 
@@ -99,11 +100,11 @@ export function RentalHome({ queryParams }: { queryParams: RentalQuery }) {
           {catalog.kind === "loading" ? <p role="status">Loading rentals…</p> : catalog.kind !== "ready" ? <p role="alert">Rentals are temporarily unavailable.</p> : results.length ? (
             <div className={`market-grid market-grid-${filters.view}`}>
               {results.map((listing) => {
-                const photo = rentalPhotoSource(listing.detail_ref, listing.photo_refs[0]);
+                const [photo] = rentalPhotoSources(listing.detail_ref, listing.photo_refs);
                 return (
                   <article key={listing.detail_ref} className="market-card" id={`rental-${listing.detail_ref}`}>
                     <Link href={`/properties/${encodeURIComponent(listing.detail_ref)}?${query}`} className="market-card-link" aria-label={`View ${listing.title}`}>
-                      {photo && <div className="market-card-image"><Image src={photo} alt="" fill unoptimized /></div>}
+                      <div className="market-card-image"><RentalPhoto key={photo} src={photo} alt="" fill /></div>
                       <div className="market-card-copy">
                         <p className="market-card-price">RM {formatNumber(listing.rent)} <small>/ month</small></p>
                         <h3>{listing.title}</h3>

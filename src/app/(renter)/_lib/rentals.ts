@@ -12,6 +12,10 @@ export function rentalPhotoSource(detailRef: string, photoRef?: string) {
     .replace("[photo_ref]", encodeURIComponent(photoRef));
 }
 
+export function rentalPhotoSources(detailRef: string, photoRefs: readonly string[]) {
+  return photoRefs.map((ref) => rentalPhotoSource(detailRef, ref)).filter((src) => src !== null);
+}
+
 function queryInteger(value: RentalQuery[string], min: number, max: number) {
   if (typeof value !== "string" || !/^\d+$/.test(value)) return null;
   const number = Number(value);
