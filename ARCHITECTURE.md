@@ -1,5 +1,5 @@
 # Architecture — principles and decision log
-Web renter :5173 and agent :5174 (Next.js App Router) -> same-origin `/api` rewrites -> Next.js API :3000 (Node.js Route Handlers); signed Meta webhook -> normalized inbound; gateway -> conversations/state -> domain policies and scoped tools -> MongoDB/Redis/media -> semantic response -> web/WA renderer. One engine, not one prompt per client. Three independent Next.js apps, no separate Express server. Node24 npm workspaces; contracts, design-tokens, UI shared. Vercel 3 projects each DEV/dev and DEMO/master. Local Mongo8/Redis7/REST via Podman only; Playwright native WSL.
+Web renter :5173 and agent :5174 (Next.js App Router) -> same-origin `/api` rewrites -> Next.js API :3001 (Node.js Route Handlers); signed Meta webhook -> normalized inbound; gateway -> conversations/state -> domain policies and scoped tools -> MongoDB/Redis/media -> semantic response -> web/WA renderer. One engine, not one prompt per client. Three independent Next.js apps, no separate Express server. Node24 npm workspaces; contracts, design-tokens, UI shared. Vercel 3 projects each DEV/dev and DEMO/master. Local Mongo8/Redis7/REST via Podman only; Playwright native WSL.
 
 ## Principles
 1. Code decides security, matching, state transitions, effects. Model reads/classifies/extracts/explains only.

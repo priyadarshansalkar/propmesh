@@ -5,7 +5,7 @@ Each developer runs `git switch dev && git pull --ff-only origin dev`, then crea
 |---|---|---|---|
 | Dev1 | feat/renter-portal | tasks/01-renter/R01–R08 | localhost:5173 |
 | Dev2 | feat/agent-portal | tasks/02-agent/A01–A08 | localhost:5174 |
-| Dev3 | feat/backend-api | tasks/03-backend/B01–B09 | localhost:3000 |
+| Dev3 | feat/backend-api | tasks/03-backend/B01–B09 | localhost:3001 |
 | Dev4 | feat/ai-evaluation | tasks/04-ai-qa/Q01–Q06 | Playground and test runner |
 
 ## Dev1 prompt

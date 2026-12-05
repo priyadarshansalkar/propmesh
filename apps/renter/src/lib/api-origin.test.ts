@@ -2,12 +2,12 @@ import { expect, it } from "vitest";
 import { apiOrigin } from "./api-origin";
 
 it("uses the local API by default", () => {
-  expect(apiOrigin(undefined, false)).toBe("http://localhost:3000");
+  expect(apiOrigin(undefined, false)).toBe("http://localhost:3001");
 });
 
 it("requires an explicit HTTPS target for hosted builds", () => {
   expect(() => apiOrigin(undefined, true)).toThrow();
-  expect(() => apiOrigin("http://localhost:3000", true)).toThrow();
+  expect(() => apiOrigin("http://localhost:3001", true)).toThrow();
   expect(apiOrigin("https://api.example.test/", true)).toBe("https://api.example.test");
 });
 

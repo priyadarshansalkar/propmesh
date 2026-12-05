@@ -9,3 +9,5 @@ Scope: UC1–UC3, English only, KL city residential rentals (apartments/landed).
 - At task completion: summarize diff, tests/pass counts, unresolved risks, next dependency. Lead approves contract changes and release. No scope creep.
 
 - v3.0: all three apps Next.js App Router, Node.js runtime for API. Read docs/nextjs-foundation.md before scaffold. Only API imports server infrastructure; no direct DB or AI from UI Server Components or Server Actions. Do not cache personalized responses or private media. Keep existing API paths and collection names. Vitest plus HTTP integration and native Playwright.
+
+- Local app ports: renter 5173, agent 5174, API 3001. Hosted portals use their environment-specific API_ORIGIN.

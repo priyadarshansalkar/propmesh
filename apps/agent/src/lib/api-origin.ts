@@ -3,7 +3,7 @@ import { z } from "zod";
 const originSchema = z.url().regex(/^https?:\/\/[^/?#@\\\s%]+\/?$/i);
 
 export function apiOrigin(value: string | undefined, hosted: boolean): string {
-  const result = originSchema.safeParse(value ?? (hosted ? undefined : "http://localhost:3000"));
+  const result = originSchema.safeParse(value ?? (hosted ? undefined : "http://localhost:3001"));
   if (!result.success) throw new Error("API_ORIGIN must be an HTTP(S) origin");
 
   const url = new URL(result.data);
