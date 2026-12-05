@@ -1,5 +1,7 @@
 import { randomUUID } from "node:crypto";
 import { ApiError } from "@propmesh/contracts/common";
+import { demoRenterCatalog } from "../../../infrastructure/demo-renter-catalog";
+import { isVercelDeployment } from "../../../infrastructure/env";
 import { readRenterCatalog } from "../../../infrastructure/renter-catalog";
 import { guestConfig, hasGuest } from "../../../security/renter-guest";
 
@@ -16,10 +18,16 @@ export function renterError(status: number, code: ErrorCode) {
 }
 
 export async function withRenterCatalog(request: Request, read: (details: Awaited<ReturnType<typeof readRenterCatalog>>) => Response) {
+  const hasQuery = Boolean(new URL(request.url).search);
+  if (isVercelDeployment()) {
+    // The public demo has no repository, credentials, or guest identity.
+    return hasQuery ? renterError(400, "invalid_request") : read(demoRenterCatalog);
+  }
+
   const config = guestConfig();
   if (!config) return renterError(503, "unavailable");
   if (!hasGuest(request, config)) return renterError(401, "unauthenticated");
-  if (new URL(request.url).search) return renterError(400, "invalid_request");
+  if (hasQuery) return renterError(400, "invalid_request");
 
   try {
     return read(await readRenterCatalog(config.brokerId, config.secret));

@@ -2,6 +2,11 @@ import "server-only";
 import { z } from "zod";
 
 export type Environment = Readonly<Record<string, string | undefined>>;
+
+export function isVercelDeployment(): boolean {
+  return process.env.VERCEL === "1";
+}
+
 const required = (name: string) => z.string({ error: `${name} is required` }).trim().min(1, `${name} is required`);
 const baseSchema = z.object({
   NODE_ENV: z.enum(["development", "test", "production"]).default("development"),
