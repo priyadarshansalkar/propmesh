@@ -1,7 +1,7 @@
 import type { z } from "zod";
 
 export type AgentRole = "renter" | "agent";
-export type AgentContext = Readonly<{ role: AgentRole; userId: string; history: readonly { role: "user" | "assistant"; text: string }[]; message: string; name?: string; criteria?: string; openViewing?: string; now: Date }>;
+export type AgentContext = Readonly<{ role: AgentRole; userId: string; history: readonly { role: "user" | "assistant"; text: string }[]; message: string; name?: string; criteria?: string; openViewing?: string; assignedAgentId?: string; now: Date }>;
 export type ToolContext = Readonly<{ role: AgentRole; userId: string; assignedAgentId?: string }>;
 export type JsonSchema = Readonly<Record<string, unknown>>;
 
