@@ -6,8 +6,8 @@ let connection: Promise<MongoClient> | undefined;
 
 async function connect(uri: string) {
   const client = new MongoClient(uri, {
-    serverSelectionTimeoutMS: 2_000,
-    timeoutMS: 2_000,
+    serverSelectionTimeoutMS: 5_000,
+    timeoutMS: 5_000,
   });
 
   try {

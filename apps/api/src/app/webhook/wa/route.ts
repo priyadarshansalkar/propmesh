@@ -28,6 +28,7 @@ export async function POST(request: Request) {
   const length = Number(request.headers.get("content-length") ?? "0");
   if (length > maxBodyBytes) return Response.json({ error: "payload_too_large" }, { status: 413 });
   const raw = new Uint8Array(await request.arrayBuffer());
+  if (!config.appSecret) return Response.json({ error: "unavailable" }, { status: 503 });
   if (raw.length > maxBodyBytes || !verifySignature(raw, request.headers.get("x-hub-signature-256"), config.appSecret)) return Response.json({ error: "unauthorized" }, { status: 401 });
   let payload: unknown;
   try { payload = JSON.parse(new TextDecoder().decode(raw)); } catch { return new Response(null, { status: 200 }); }
@@ -35,7 +36,7 @@ export async function POST(request: Request) {
   if (!normalized || normalized.messages.length === 0) return new Response(null, { status: 200 });
   try {
     for (const message of normalized.messages) {
-      const result = await inbox.acceptOnce({ providerMessageId: message.providerMessageId, receiverId: normalized.receiverId, message, receivedAt: new Date(), status: "received" });
+      const result = await inbox.acceptOnce({ providerMessageId: message.providerMessageId, receiverId: normalized.receiverId, message, receivedAt: new Date(), status: "received", attempts: 0, lockedUntil: null, lastError: null });
       if (result === "accepted") void inbox.markStatus(message.providerMessageId, "processing").then(() => processor(message)).then(() => inbox.markStatus(message.providerMessageId, "done")).catch(async () => { await inbox.markStatus(message.providerMessageId, "failed"); console.error("whatsapp processing failed", { sender: masked(message.sender) }); });
     }
   } catch { return Response.json({ error: "unavailable" }, { status: 503 }); }

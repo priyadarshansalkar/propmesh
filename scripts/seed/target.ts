@@ -29,7 +29,7 @@ export function seedTarget<T extends SeedEnvironment>(environment: T, database: 
 export function localTarget(database: string, confirmation: string | undefined, env: NodeJS.ProcessEnv) {
   const target = seedTarget(database === "propmesh_test" ? "test" : "local", database);
   if (confirmation !== database || (env.APP_ENV && env.APP_ENV !== "local") ||
-      (env.REDIS_PREFIX && env.REDIS_PREFIX !== "local:") || (env.MONGODB_DB && env.MONGODB_DB !== database)) {
+      (env.MONGODB_DB && env.MONGODB_DB !== database)) {
     throw new SeedUsageError("Local seed target confirmation or environment mismatch");
   }
   return target;
@@ -40,7 +40,7 @@ export function cloudTarget(environment: "dev" | "demo", database: string, confi
   const target = seedTarget(environment, database);
   const requiredConfirmation = environment === "demo" ? "SEED-DEMO" : database;
   if (confirmation !== requiredConfirmation || env.APP_ENV !== environment ||
-      env.MONGODB_DB !== database || env.REDIS_PREFIX !== environment + ":") {
+      env.MONGODB_DB !== database) {
     throw new SeedUsageError("Cloud seed environment or release confirmation mismatch");
   }
   const uri = env.F03_MONGODB_URI ?? env.MONGODB_URI;

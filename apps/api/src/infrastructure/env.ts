@@ -1,22 +1,20 @@
 import "server-only";
 import { z } from "zod";
 
-const mongoConfig = z.strictObject({
-  uri: z.string().regex(/^mongodb(?:\+srv)?:\/\/[^\s]+$/),
-  database: z.string().regex(/^[a-zA-Z0-9_-]{1,63}$/),
+export type Environment = Readonly<Record<string, string | undefined>>;
+const required = (name: string) => z.string({ error: `${name} is required` }).trim().min(1, `${name} is required`);
+const baseSchema = z.object({
+  NODE_ENV: z.enum(["development", "test", "production"]).default("development"),
+  MONGODB_URI: required("MONGODB_URI").regex(/^mongodb(?:\+srv)?:\/\/[^\s]+$/, "MONGODB_URI must use mongodb:// or mongodb+srv://"),
+  MONGODB_DB: required("MONGODB_DB"), OPENAI_API_KEY: required("OPENAI_API_KEY"), OPENAI_MODEL: required("OPENAI_MODEL: set the model id"),
+  MAX_AGENT_STEPS: z.coerce.number().int().min(1).max(10).default(5), AGENT_TIMEOUT_MS: z.coerce.number().int().min(1000).max(60000).default(20000),
+  WHATSAPP_TOKEN: required("WHATSAPP_TOKEN"), WHATSAPP_PHONE_NUMBER_ID: required("WHATSAPP_PHONE_NUMBER_ID").regex(/^\d+$/, "WHATSAPP_PHONE_NUMBER_ID must contain digits only"), WHATSAPP_API_VERSION: required("WHATSAPP_API_VERSION").regex(/^v\d+\.\d+$/, "WHATSAPP_API_VERSION must match v<number>.<number>"), WHATSAPP_APP_SECRET: z.string().trim().optional(), WEBHOOK_VERIFY_TOKEN: required("WEBHOOK_VERIFY_TOKEN"), WHATSAPP_WABA_ID: z.string().trim().optional(),
+  CRON_SECRET: required("CRON_SECRET"), DEFAULT_AGENT_ID: required("DEFAULT_AGENT_ID"), RELAX_RENT_PCT: z.coerce.number().min(0).max(50).default(10), MEDIA_MODE: z.enum(["local", "cloud"]).default("local"), DEV_CHAT_ROUTE_ENABLED: z.enum(["true", "false"]).default("false"),
 });
-
-export function readMongoConfig() {
-  const result = mongoConfig.safeParse({
-    uri: process.env.MONGODB_URI,
-    database: process.env.MONGODB_DB,
-  });
-  if (!result.success) throw new Error("Invalid MongoDB configuration");
-  return result.data;
-}
-
-export function readWhatsAppConfig() {
-  const result = z.strictObject({ verifyToken: z.string().min(1), appSecret: z.string().min(1) }).safeParse({ verifyToken: process.env.WHATSAPP_VERIFY_TOKEN, appSecret: process.env.WHATSAPP_APP_SECRET });
-  if (!result.success) throw new Error("Invalid WhatsApp configuration");
-  return result.data;
-}
+export type ServerConfig = z.output<typeof baseSchema>;
+export function parseServerConfig(environment: Environment): ServerConfig { const parsed = baseSchema.safeParse(environment); const issues = parsed.success ? [] : parsed.error.issues.map((issue) => `${String(issue.path[0] ?? "configuration")}: ${issue.message}`); if (environment.NODE_ENV === "production") { if (!environment.WHATSAPP_APP_SECRET?.trim()) issues.push("WHATSAPP_APP_SECRET is required in production"); if ((environment.CRON_SECRET?.length ?? 0) < 32) issues.push("CRON_SECRET must be at least 32 characters in production"); if (!environment.WEBHOOK_VERIFY_TOKEN?.trim() || environment.WEBHOOK_VERIFY_TOKEN === "change-me") issues.push("WEBHOOK_VERIFY_TOKEN must be configured in production"); if (environment.DEV_CHAT_ROUTE_ENABLED === "true") issues.push("DEV_CHAT_ROUTE_ENABLED must be false in production"); } if (issues.length > 0) throw new Error(issues.join("; ")); return parsed.data as ServerConfig; }
+export function readServerConfig(): ServerConfig { return parseServerConfig(process.env); }
+export function readMongoConfig() { const result = z.object({ MONGODB_URI: required("MONGODB_URI").regex(/^mongodb(?:\+srv)?:\/\/[^\s]+$/), MONGODB_DB: required("MONGODB_DB") }).safeParse(process.env); if (!result.success) throw new Error(result.error.issues.map((issue) => `${String(issue.path[0])}: ${issue.message}`).join("; ")); return { uri: result.data.MONGODB_URI, database: result.data.MONGODB_DB }; }
+export function readOpenAIConfig() { const result = z.object({ OPENAI_API_KEY: required("OPENAI_API_KEY"), OPENAI_MODEL: required("OPENAI_MODEL: set the model id"), MAX_AGENT_STEPS: z.coerce.number().int().min(1).max(10).default(5), AGENT_TIMEOUT_MS: z.coerce.number().int().min(1000).max(60000).default(20000) }).safeParse(process.env); if (!result.success) throw new Error(result.error.issues.map((issue) => `${String(issue.path[0])}: ${issue.message}`).join("; ")); return { apiKey: result.data.OPENAI_API_KEY, model: result.data.OPENAI_MODEL, maxSteps: result.data.MAX_AGENT_STEPS, timeoutMs: result.data.AGENT_TIMEOUT_MS }; }
+export function readWhatsAppConfig() { const result = z.object({ NODE_ENV: z.enum(["development", "test", "production"]).default("development"), WHATSAPP_TOKEN: required("WHATSAPP_TOKEN"), WHATSAPP_PHONE_NUMBER_ID: required("WHATSAPP_PHONE_NUMBER_ID").regex(/^\d+$/, "WHATSAPP_PHONE_NUMBER_ID must contain digits only"), WHATSAPP_API_VERSION: required("WHATSAPP_API_VERSION").regex(/^v\d+\.\d+$/, "WHATSAPP_API_VERSION must match v<number>.<number>"), WEBHOOK_VERIFY_TOKEN: required("WEBHOOK_VERIFY_TOKEN"), WHATSAPP_APP_SECRET: z.string().trim().optional() }).safeParse(process.env); if (!result.success) throw new Error(result.error.issues.map((issue) => `${String(issue.path[0])}: ${issue.message}`).join("; ")); if (result.data.NODE_ENV === "production" && !result.data.WHATSAPP_APP_SECRET) throw new Error("WHATSAPP_APP_SECRET is required in production"); return { token: result.data.WHATSAPP_TOKEN, phoneNumberId: result.data.WHATSAPP_PHONE_NUMBER_ID, apiVersion: result.data.WHATSAPP_API_VERSION, verifyToken: result.data.WEBHOOK_VERIFY_TOKEN, appSecret: result.data.WHATSAPP_APP_SECRET }; }
+export function readScriptMongoConfig(environment: Environment) { const result = z.object({ MONGODB_URI: required("MONGODB_URI").regex(/^mongodb(?:\+srv)?:\/\/[^\s]+$/), MONGODB_DB: required("MONGODB_DB") }).safeParse(environment); if (!result.success) throw new Error(result.error.issues.map((issue) => `${String(issue.path[0])}: ${issue.message}`).join("; ")); return result.data; }
