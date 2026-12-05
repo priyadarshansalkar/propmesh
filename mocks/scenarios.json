@@ -1,0 +1,56 @@
+{
+  "synthetic": true,
+  "mode": "mock_only",
+  "uc1": {
+    "exact": "mock_message_32e5d99fd18cfbf1",
+    "pending": "mock_message_bcb7aff825a35ae8",
+    "steps": [
+      "Set area, beds and rent",
+      "Show own exact matches",
+      "Show pending partner card without media"
+    ]
+  },
+  "uc2": {
+    "viewing_ref": "mock_new_viewing_81d7f7fbcf2d06b6",
+    "status": "pending_verification",
+    "proposed_at": null,
+    "revision": 0,
+    "steps": [
+      "Express interest",
+      "Choose a future 30-minute slot from the injected clock",
+      "Consent",
+      "Remain pending until verified"
+    ]
+  },
+  "uc3": {
+    "draft": {
+      "draft_ref": "mock_draft_2167f57c8265abbb",
+      "revision": 0,
+      "status": "draft",
+      "fields": {
+        "property_type": "apartment",
+        "subtype": null,
+        "area": "Bangsar",
+        "exact_location": null,
+        "rent": null,
+        "beds": null,
+        "baths": null,
+        "furnished": null,
+        "floor_area_sqft": null,
+        "facing": null,
+        "available_from": null,
+        "facilities": []
+      },
+      "photo_refs": [],
+      "issues": [
+        "Collect missing details before submitting for broker review."
+      ]
+    },
+    "steps": [
+      "Open owner draft",
+      "Collect missing details",
+      "Submit for human review",
+      "Publish only after authorized approval"
+    ]
+  }
+}

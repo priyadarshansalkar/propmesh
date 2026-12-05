@@ -1,47 +1,28 @@
 {
-  "message_id": "mock_msg_1",
   "revision": 1,
-  "type": "property_results",
-  "text": "Three sample matches in Bangsar.",
+  "filters": {
+    "area": "Bangsar",
+    "budget_max": 1350,
+    "bedrooms": 1,
+    "property_type": "apartment",
+    "must_have": [],
+    "nice_to_have": []
+  },
+  "message_id": "mock_message_32e5d99fd18cfbf1",
   "cards": [
     {
       "kind": "authorized",
-      "detail_ref": "mock_detail_412",
+      "detail_ref": "mock_detail_85b75852e9953e78",
       "title": "1-bedroom in Bangsar (sample)",
       "area": "Bangsar",
       "beds": 1,
       "rent": 1350,
       "relaxed_label": null,
       "photo_refs": []
-    },
-    {
-      "kind": "authorized",
-      "detail_ref": "mock_detail_388",
-      "title": "1-bedroom in Bangsar (sample)",
-      "area": "Bangsar",
-      "beds": 1,
-      "rent": 1450,
-      "relaxed_label": null,
-      "photo_refs": []
-    },
-    {
-      "kind": "authorized",
-      "detail_ref": "mock_detail_95",
-      "title": "1-bedroom in Bangsar (sample)",
-      "area": "Bangsar",
-      "beds": 1,
-      "rent": 1500,
-      "relaxed_label": null,
-      "photo_refs": []
     }
   ],
-  "actions": [],
-  "filters": {
-    "area": "Bangsar",
-    "budget_max": 1500,
-    "bedrooms": 1,
-    "property_type": null,
-    "must_have": [],
-    "nice_to_have": []
+  "presentation": {
+    "kind": "text",
+    "text": "Matching sample homes."
   }
 }

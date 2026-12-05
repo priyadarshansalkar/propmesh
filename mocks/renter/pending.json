@@ -1,25 +1,25 @@
 {
-  "message_id": "mock_msg_2",
   "revision": 1,
-  "type": "property_results",
-  "text": "Partner listing pending approval.",
+  "filters": {
+    "area": "Mont Kiara",
+    "budget_max": 2400,
+    "bedrooms": 3,
+    "property_type": "apartment",
+    "must_have": [],
+    "nice_to_have": []
+  },
+  "message_id": "mock_message_bcb7aff825a35ae8",
+  "presentation": {
+    "kind": "pending_review"
+  },
   "cards": [
     {
       "kind": "pending",
-      "share_ref": "mock_share_1",
+      "share_ref": "mock_share_f49a0a7eeb67a11e",
       "area": "Mont Kiara",
-      "beds": 2,
-      "rent": 2000,
+      "beds": 3,
+      "rent": 2400,
       "relaxed_label": null
     }
-  ],
-  "actions": [],
-  "filters": {
-    "area": "Mont Kiara",
-    "budget_max": 2000,
-    "bedrooms": 2,
-    "property_type": null,
-    "must_have": [],
-    "nice_to_have": []
-  }
+  ]
 }

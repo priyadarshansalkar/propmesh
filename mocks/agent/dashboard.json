@@ -1,31 +1,593 @@
 {
   "synthetic": true,
-  "broker": "Sample broker",
-  "ownInventory": 23,
-  "activeLeads": 10,
-  "hotLeads": 4,
-  "viewings": 8,
-  "pendingApprovals": 2,
+  "historical_only": true,
+  "broker": "Bangsar Homes (sample)",
+  "placeholder": "mocks/assets/property-placeholder.webp",
+  "own_inventory": [
+    {
+      "card": {
+        "kind": "authorized",
+        "detail_ref": "mock_detail_85b75852e9953e78",
+        "title": "1-bedroom in Bangsar (sample)",
+        "area": "Bangsar",
+        "beds": 1,
+        "rent": 1350,
+        "relaxed_label": null,
+        "photo_refs": []
+      },
+      "revision": 0,
+      "status": "available"
+    },
+    {
+      "card": {
+        "kind": "authorized",
+        "detail_ref": "mock_detail_60f5bcf3166c9a56",
+        "title": "1-bedroom in Bangsar (sample)",
+        "area": "Bangsar",
+        "beds": 1,
+        "rent": 1450,
+        "relaxed_label": null,
+        "photo_refs": []
+      },
+      "revision": 0,
+      "status": "available"
+    },
+    {
+      "card": {
+        "kind": "authorized",
+        "detail_ref": "mock_detail_b5bbec70f5085147",
+        "title": "1-bedroom in Bangsar (sample)",
+        "area": "Bangsar",
+        "beds": 1,
+        "rent": 1500,
+        "relaxed_label": null,
+        "photo_refs": []
+      },
+      "revision": 0,
+      "status": "available"
+    },
+    {
+      "card": {
+        "kind": "authorized",
+        "detail_ref": "mock_detail_a14832969cdf1c70",
+        "title": "2-bedroom in Bangsar (sample)",
+        "area": "Bangsar",
+        "beds": 2,
+        "rent": 1800,
+        "relaxed_label": null,
+        "photo_refs": []
+      },
+      "revision": 0,
+      "status": "available"
+    },
+    {
+      "card": {
+        "kind": "authorized",
+        "detail_ref": "mock_detail_4c30b9106efe68f0",
+        "title": "2-bedroom in Bangsar (sample)",
+        "area": "Bangsar",
+        "beds": 2,
+        "rent": 2300,
+        "relaxed_label": null,
+        "photo_refs": []
+      },
+      "revision": 0,
+      "status": "available"
+    },
+    {
+      "card": {
+        "kind": "authorized",
+        "detail_ref": "mock_detail_2fd8e77811a34a24",
+        "title": "Studio in Bangsar (sample)",
+        "area": "Bangsar",
+        "beds": 0,
+        "rent": 1100,
+        "relaxed_label": null,
+        "photo_refs": []
+      },
+      "revision": 0,
+      "status": "available"
+    },
+    {
+      "card": {
+        "kind": "authorized",
+        "detail_ref": "mock_detail_ba853ee0ba0c8d87",
+        "title": "1-bedroom in Bangsar (sample)",
+        "area": "Bangsar",
+        "beds": 1,
+        "rent": 1700,
+        "relaxed_label": null,
+        "photo_refs": []
+      },
+      "revision": 0,
+      "status": "available"
+    },
+    {
+      "card": {
+        "kind": "authorized",
+        "detail_ref": "mock_detail_aea6fde5d5180537",
+        "title": "3-bedroom in Bangsar (sample)",
+        "area": "Bangsar",
+        "beds": 3,
+        "rent": 2900,
+        "relaxed_label": null,
+        "photo_refs": []
+      },
+      "revision": 0,
+      "status": "available"
+    },
+    {
+      "card": {
+        "kind": "authorized",
+        "detail_ref": "mock_detail_bad562d0f223c275",
+        "title": "1-bedroom in Bangsar (sample)",
+        "area": "Bangsar",
+        "beds": 1,
+        "rent": 1900,
+        "relaxed_label": null,
+        "photo_refs": []
+      },
+      "revision": 0,
+      "status": "available"
+    },
+    {
+      "card": {
+        "kind": "authorized",
+        "detail_ref": "mock_detail_1e28596f1001d01b",
+        "title": "2-bedroom in Bangsar South (sample)",
+        "area": "Bangsar South",
+        "beds": 2,
+        "rent": 1900,
+        "relaxed_label": null,
+        "photo_refs": []
+      },
+      "revision": 0,
+      "status": "available"
+    },
+    {
+      "card": {
+        "kind": "authorized",
+        "detail_ref": "mock_detail_58e500fa31538000",
+        "title": "2-bedroom in Bangsar South (sample)",
+        "area": "Bangsar South",
+        "beds": 2,
+        "rent": 1750,
+        "relaxed_label": null,
+        "photo_refs": []
+      },
+      "revision": 0,
+      "status": "available"
+    },
+    {
+      "card": {
+        "kind": "authorized",
+        "detail_ref": "mock_detail_8dc2310fa0ea8c2b",
+        "title": "1-bedroom in Bangsar South (sample)",
+        "area": "Bangsar South",
+        "beds": 1,
+        "rent": 1300,
+        "relaxed_label": null,
+        "photo_refs": []
+      },
+      "revision": 0,
+      "status": "available"
+    },
+    {
+      "card": {
+        "kind": "authorized",
+        "detail_ref": "mock_detail_1b50ca52a95db632",
+        "title": "3-bedroom in Bangsar South (sample)",
+        "area": "Bangsar South",
+        "beds": 3,
+        "rent": 2600,
+        "relaxed_label": null,
+        "photo_refs": []
+      },
+      "revision": 0,
+      "status": "available"
+    },
+    {
+      "card": {
+        "kind": "authorized",
+        "detail_ref": "mock_detail_a2b6462eaa19dc01",
+        "title": "3-bedroom in Cheras (sample)",
+        "area": "Cheras",
+        "beds": 3,
+        "rent": 1600,
+        "relaxed_label": null,
+        "photo_refs": []
+      },
+      "revision": 0,
+      "status": "available"
+    },
+    {
+      "card": {
+        "kind": "authorized",
+        "detail_ref": "mock_detail_a6c9251a62d901ab",
+        "title": "2-bedroom in Cheras (sample)",
+        "area": "Cheras",
+        "beds": 2,
+        "rent": 1200,
+        "relaxed_label": null,
+        "photo_refs": []
+      },
+      "revision": 0,
+      "status": "available"
+    },
+    {
+      "card": {
+        "kind": "authorized",
+        "detail_ref": "mock_detail_e71a33170bba99c9",
+        "title": "1-bedroom in Cheras (sample)",
+        "area": "Cheras",
+        "beds": 1,
+        "rent": 900,
+        "relaxed_label": null,
+        "photo_refs": []
+      },
+      "revision": 0,
+      "status": "available"
+    },
+    {
+      "card": {
+        "kind": "authorized",
+        "detail_ref": "mock_detail_d6cc202dd6754d57",
+        "title": "1-bedroom in Titiwangsa (sample)",
+        "area": "Titiwangsa",
+        "beds": 1,
+        "rent": 1200,
+        "relaxed_label": null,
+        "photo_refs": []
+      },
+      "revision": 0,
+      "status": "available"
+    },
+    {
+      "card": {
+        "kind": "authorized",
+        "detail_ref": "mock_detail_0b80968d7a3185b9",
+        "title": "1-bedroom in Titiwangsa (sample)",
+        "area": "Titiwangsa",
+        "beds": 1,
+        "rent": 1450,
+        "relaxed_label": null,
+        "photo_refs": []
+      },
+      "revision": 0,
+      "status": "available"
+    },
+    {
+      "card": {
+        "kind": "authorized",
+        "detail_ref": "mock_detail_934429c99c4153a7",
+        "title": "2-bedroom in Titiwangsa (sample)",
+        "area": "Titiwangsa",
+        "beds": 2,
+        "rent": 1600,
+        "relaxed_label": null,
+        "photo_refs": []
+      },
+      "revision": 0,
+      "status": "available"
+    },
+    {
+      "card": {
+        "kind": "authorized",
+        "detail_ref": "mock_detail_e25ac48507db2e83",
+        "title": "3-bedroom in Titiwangsa (sample)",
+        "area": "Titiwangsa",
+        "beds": 3,
+        "rent": 2200,
+        "relaxed_label": null,
+        "photo_refs": []
+      },
+      "revision": 0,
+      "status": "available"
+    },
+    {
+      "card": {
+        "kind": "authorized",
+        "detail_ref": "mock_detail_3cc7d9348365e5f9",
+        "title": "4-bedroom landed home in Bangsar (sample)",
+        "area": "Bangsar",
+        "beds": 4,
+        "rent": 6800,
+        "relaxed_label": null,
+        "photo_refs": []
+      },
+      "revision": 0,
+      "status": "available"
+    },
+    {
+      "card": {
+        "kind": "authorized",
+        "detail_ref": "mock_detail_0dcc91f54a0f4a77",
+        "title": "4-bedroom landed home in Bangsar South (sample)",
+        "area": "Bangsar South",
+        "beds": 4,
+        "rent": 5600,
+        "relaxed_label": null,
+        "photo_refs": []
+      },
+      "revision": 0,
+      "status": "available"
+    },
+    {
+      "card": {
+        "kind": "authorized",
+        "detail_ref": "mock_detail_fca9d76861602324",
+        "title": "4-bedroom landed home in Titiwangsa (sample)",
+        "area": "Titiwangsa",
+        "beds": 4,
+        "rent": 5900,
+        "relaxed_label": null,
+        "photo_refs": []
+      },
+      "revision": 0,
+      "status": "available"
+    }
+  ],
+  "summary": {
+    "own_inventory": 23,
+    "leads": 10,
+    "hot_leads": 4,
+    "viewings": 8,
+    "pending_approvals": 2
+  },
+  "historical_examples": {
+    "leads": [
+      {
+        "request_ref": "mock_historical_request_bb6f89a41165b2dd",
+        "reasons": [
+          "started",
+          "area",
+          "budget",
+          "bedrooms",
+          "matches",
+          "detail",
+          "interest",
+          "viewing_request",
+          "verified"
+        ],
+        "value": 100,
+        "band": "hot"
+      },
+      {
+        "request_ref": "mock_historical_request_8cb8d0e5fc2e1561",
+        "reasons": [
+          "started",
+          "area",
+          "budget",
+          "bedrooms",
+          "matches",
+          "detail",
+          "interest",
+          "viewing_request",
+          "verified"
+        ],
+        "value": 100,
+        "band": "hot"
+      },
+      {
+        "request_ref": "mock_historical_request_64c7c0eb89133fc9",
+        "reasons": [
+          "started",
+          "area",
+          "budget",
+          "bedrooms",
+          "matches",
+          "detail",
+          "interest",
+          "viewing_request",
+          "verified"
+        ],
+        "value": 100,
+        "band": "hot"
+      },
+      {
+        "request_ref": "mock_historical_request_c520c304766c3785",
+        "reasons": [
+          "started",
+          "area",
+          "budget",
+          "bedrooms",
+          "matches",
+          "detail",
+          "interest",
+          "viewing_request",
+          "verified"
+        ],
+        "value": 100,
+        "band": "hot"
+      },
+      {
+        "request_ref": "mock_historical_request_940396f95314312e",
+        "reasons": [
+          "started",
+          "area",
+          "budget",
+          "bedrooms",
+          "matches",
+          "detail",
+          "interest"
+        ],
+        "value": 70,
+        "band": "warm"
+      },
+      {
+        "request_ref": "mock_historical_request_c603895987b93332",
+        "reasons": [
+          "started",
+          "area",
+          "budget",
+          "bedrooms",
+          "matches",
+          "detail",
+          "interest"
+        ],
+        "value": 70,
+        "band": "warm"
+      },
+      {
+        "request_ref": "mock_historical_request_881624c9401fe29b",
+        "reasons": [
+          "started",
+          "area",
+          "budget",
+          "bedrooms",
+          "matches",
+          "detail",
+          "interest"
+        ],
+        "value": 70,
+        "band": "warm"
+      },
+      {
+        "request_ref": "mock_historical_request_47221750253b11f5",
+        "reasons": [
+          "started",
+          "area",
+          "budget",
+          "bedrooms",
+          "matches",
+          "detail",
+          "interest"
+        ],
+        "value": 70,
+        "band": "warm"
+      },
+      {
+        "request_ref": "mock_historical_request_c499ce2c0c3235fc",
+        "reasons": [
+          "started",
+          "area",
+          "budget"
+        ],
+        "value": 25,
+        "band": "cold"
+      },
+      {
+        "request_ref": "mock_historical_request_e1fa8a8d0e4f9ef3",
+        "reasons": [
+          "started",
+          "area",
+          "budget"
+        ],
+        "value": 25,
+        "band": "cold"
+      }
+    ],
+    "viewings": [
+      {
+        "viewing_ref": "mock_historical_viewing_9aa53eef1636854a",
+        "status": "confirmed",
+        "revision": 1,
+        "proposed_at": null
+      },
+      {
+        "viewing_ref": "mock_historical_viewing_bcb41a94c0e20198",
+        "status": "completed",
+        "revision": 1,
+        "proposed_at": null
+      },
+      {
+        "viewing_ref": "mock_historical_viewing_e704e4b33bd5b60b",
+        "status": "pending_confirmation",
+        "revision": 1,
+        "proposed_at": null
+      },
+      {
+        "viewing_ref": "mock_historical_viewing_e5ea0bcb749a42cc",
+        "status": "cancelled",
+        "revision": 1,
+        "proposed_at": null
+      },
+      {
+        "viewing_ref": "mock_historical_viewing_1205c4c96c11a035",
+        "status": "pending_verification",
+        "revision": 1,
+        "proposed_at": null
+      },
+      {
+        "viewing_ref": "mock_historical_viewing_4c748e9d3e55883d",
+        "status": "pending_confirmation",
+        "revision": 1,
+        "proposed_at": null
+      },
+      {
+        "viewing_ref": "mock_historical_viewing_d84b3505d2592592",
+        "status": "pending_verification",
+        "revision": 1,
+        "proposed_at": null
+      },
+      {
+        "viewing_ref": "mock_historical_viewing_52aaa279450613ce",
+        "status": "pending_verification",
+        "revision": 1,
+        "proposed_at": null
+      }
+    ],
+    "shares": [
+      {
+        "share_ref": "mock_historical_share_29116af446efc05c",
+        "direction": "outgoing",
+        "historical_status": "pending"
+      },
+      {
+        "share_ref": "mock_historical_share_6e0a59b810e44fbb",
+        "direction": "outgoing",
+        "historical_status": "approved"
+      },
+      {
+        "share_ref": "mock_historical_share_db95166c182ba67a",
+        "direction": "outgoing",
+        "historical_status": "declined"
+      },
+      {
+        "share_ref": "mock_historical_share_92582d6662eba52a",
+        "direction": "outgoing",
+        "historical_status": "expired"
+      },
+      {
+        "share_ref": "mock_historical_share_4346930fb68afaa9",
+        "direction": "outgoing",
+        "historical_status": "pending"
+      },
+      {
+        "share_ref": "mock_historical_share_406c79056816105d",
+        "direction": "outgoing",
+        "historical_status": "approved"
+      }
+    ]
+  },
   "notifications": [
     {
-      "id": "n_demo_01",
-      "type": "VIEWING_REQUESTED",
-      "read": false
+      "notification_ref": "mock_notification_b71ace848523abec",
+      "type": "viewing_created",
+      "target_ref": "mock_historical_viewing_9aa53eef1636854a",
+      "created_at": "2026-12-05T00:00:00Z",
+      "read_at": null
     },
     {
-      "id": "n_demo_02",
-      "type": "VIEWING_REQUESTED",
-      "read": false
+      "notification_ref": "mock_notification_9a2466a5bbc00900",
+      "type": "viewing_created",
+      "target_ref": "mock_historical_viewing_bcb41a94c0e20198",
+      "created_at": "2026-12-05T00:00:00Z",
+      "read_at": null
     },
     {
-      "id": "n_demo_03",
-      "type": "VIEWING_REQUESTED",
-      "read": false
+      "notification_ref": "mock_notification_b0666e3ea7843e4c",
+      "type": "viewing_created",
+      "target_ref": "mock_historical_viewing_e704e4b33bd5b60b",
+      "created_at": "2026-12-05T00:00:00Z",
+      "read_at": null
     },
     {
-      "id": "n_demo_04",
-      "type": "VIEWING_REQUESTED",
-      "read": false
+      "notification_ref": "mock_notification_ec33f1c977cb2140",
+      "type": "viewing_created",
+      "target_ref": "mock_historical_viewing_e5ea0bcb749a42cc",
+      "created_at": "2026-12-05T00:00:00Z",
+      "read_at": null
     }
   ]
 }

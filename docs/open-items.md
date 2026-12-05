@@ -1,6 +1,6 @@
 # Project status and open items
 
-F02 and F02.1 are **complete at the contract-design level** with contract-owner approval. The frozen package is `@propmesh/contracts@0.4.0`, with 41 method assignments and 22 proposed MongoDB collections. F03 has not started in this freeze step. The [remediation report](f02-remediation-report.md) records the evidence and the limits of verification.
+F02 and F02.1 are **complete at the contract-design level** with contract-owner approval. The frozen package is `@propmesh/contracts@0.4.0`, with 41 method assignments and 22 proposed MongoDB collections. F03 and F03.1 are complete. The operator confirmed the isolated MongoDB integration, local seed and independent read-only verification in normal WSL, with 75 catalog documents in each database. [F03 verification](f03-seed-report.md) distinguishes the successful manual run from the sandbox loopback restriction. F04 awaits approval. The [remediation report](f02-remediation-report.md) records the evidence and the limits of verification.
 
 | Pending acceptance check | Owning story | Status |
 |---|---|---|

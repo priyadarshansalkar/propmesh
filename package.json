@@ -11,7 +11,7 @@
   ],
   "scripts": {
     "prework:validate": "node scripts/validate-prework.mjs",
-    "seed:validate": "node scripts/validate-prework.mjs",
+    "seed:validate": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/seed/cli.ts validate",
     "dev:renter": "npm run dev -w @propmesh/renter",
     "dev:agent": "npm run dev -w @propmesh/agent",
     "dev:api": "npm run dev -w @propmesh/api",
@@ -19,7 +19,16 @@
     "typecheck": "npm run typecheck --workspaces --if-present",
     "lint": "npm run lint --workspaces --if-present",
     "test": "npm run test --workspaces --if-present",
-    "build": "npm run build --workspaces --if-present"
+    "build": "npm run build --workspaces --if-present",
+    "seed:mocks": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/seed/cli.ts mocks",
+    "seed:local": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/seed/cli.ts local",
+    "seed:dev": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/seed/cli.ts dev",
+    "seed:demo": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/seed/cli.ts demo",
+    "seed:verify": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/seed/cli.ts verify",
+    "seed:integration": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/seed/cli.ts integration",
+    "seed:test": "vitest run scripts/seed",
+    "seed:typecheck": "tsc -p scripts/seed/tsconfig.json",
+    "images:generate": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/seed/cli.ts images"
   },
   "devDependencies": {
     "@playwright/test": "1.56.1",

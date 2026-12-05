@@ -3,7 +3,7 @@
 ## 00-foundation
 - [F01 — Workspace foundation](00-foundation/F01.md)
 - [F02 and F02.1 — Freeze contracts and schema](00-foundation/F02.md) — complete at contract-design level
-- [F03 — Seed and mocks](00-foundation/F03.md)
+- [F03 — Seed and mocks](00-foundation/F03.md) — complete, with manual WSL verification
 - [F04 — Testing and handoff](00-foundation/F04.md)
 
 ## 01-renter
