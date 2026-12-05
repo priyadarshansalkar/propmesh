@@ -1,5 +1,6 @@
 import { readWhatsAppConfig } from "../../../infrastructure/env";
 import { MongoWhatsAppInbox } from "../../../infrastructure/whatsapp-inbox";
+import { createDefaultWhatsAppInboundProcessor } from "../../../infrastructure/whatsapp-inbound";
 import { constantTimeBytesEqual, normalizePayload, verifySignature, type WhatsAppProcessor } from "../../../channels/whatsapp";
 
 export const runtime = "nodejs";
@@ -7,7 +8,7 @@ export const dynamic = "force-dynamic";
 const maxBodyBytes = 256 * 1024;
 
 const inbox = new MongoWhatsAppInbox();
-const processor: WhatsAppProcessor = async () => undefined;
+let processor: WhatsAppProcessor | undefined;
 
 function masked(phone: string) { return phone.length <= 4 ? "****" : `${"*".repeat(phone.length - 4)}${phone.slice(-4)}`; }
 
@@ -25,6 +26,7 @@ export function GET(request: Request) {
 export async function POST(request: Request) {
   let config;
   try { config = readWhatsAppConfig(); } catch { return Response.json({ error: "unavailable" }, { status: 503 }); }
+  try { processor ??= createDefaultWhatsAppInboundProcessor(); } catch { return Response.json({ error: "unavailable" }, { status: 503 }); }
   const length = Number(request.headers.get("content-length") ?? "0");
   if (length > maxBodyBytes) return Response.json({ error: "payload_too_large" }, { status: 413 });
   const raw = new Uint8Array(await request.arrayBuffer());
@@ -37,7 +39,7 @@ export async function POST(request: Request) {
   try {
     for (const message of normalized.messages) {
       const result = await inbox.acceptOnce({ providerMessageId: message.providerMessageId, receiverId: normalized.receiverId, message, receivedAt: new Date(), status: "received", attempts: 0, lockedUntil: null, lastError: null });
-      if (result === "accepted") void inbox.markStatus(message.providerMessageId, "processing").then(() => processor(message)).then(() => inbox.markStatus(message.providerMessageId, "done")).catch(async () => { await inbox.markStatus(message.providerMessageId, "failed"); console.error("whatsapp processing failed", { sender: masked(message.sender) }); });
+      if (result === "accepted") void inbox.markStatus(message.providerMessageId, "processing").then(() => processor?.(message)).then(() => inbox.markStatus(message.providerMessageId, "done")).catch(async () => { await inbox.markStatus(message.providerMessageId, "failed"); console.error("whatsapp processing failed", { sender: masked(message.sender) }); });
     }
   } catch { return Response.json({ error: "unavailable" }, { status: 503 }); }
   return new Response(null, { status: 200 });
