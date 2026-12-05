@@ -12,3 +12,7 @@ F03 local seed workflow is documented in [the seed guide](../seed/README.md). Ru
 **Historical fixtures safety:** contacts, requests, viewings, shares and notifications in this version are synthetic dashboard examples. F03 must keep historical records read-only and exclude them from active booking, approval, identity linking, notification delivery and permission lookups. Default cloud seed imports catalog only (brokers, listings, areas, places, approved assets); use historical examples only in an isolated, explicitly labelled mock/demo fixture projection. For functional demos create fresh authorized requests. Do not make historical rows into active grants by rewriting dates.
 
 Run `npm run verify && npm run test:smoke && npm run test:smoke -- --vercel-demo` locally before deploying. On the deployed demo, check `/health` and `/api/renter/state`. Check `/ready` before testing the signed provider webhook with the approved test sender. Keep Preview credentials separate from Production.
+
+## WhatsApp worker scheduling
+
+Vercel Cron is not configured. Create a cron-job.org job that runs every minute against `https://realestateaipoc.vercel.app/api/cron/whatsapp` using `GET` and this header: `Authorization: Bearer <CRON_SECRET>`. Use the exact Vercel `CRON_SECRET` value; do not put it in the URL. A successful response contains `ok: true`, plus `processed` and `sent` counts.

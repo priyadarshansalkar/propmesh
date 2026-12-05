@@ -1,4 +1,3 @@
 {
-  "framework": "nextjs",
-  "crons": [{ "path": "/api/cron/whatsapp", "schedule": "* * * * *" }]
+  "framework": "nextjs"
 }
