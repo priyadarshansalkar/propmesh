@@ -14,3 +14,9 @@ export function readMongoConfig() {
   if (!result.success) throw new Error("Invalid MongoDB configuration");
   return result.data;
 }
+
+export function readWhatsAppConfig() {
+  const result = z.strictObject({ verifyToken: z.string().min(1), appSecret: z.string().min(1) }).safeParse({ verifyToken: process.env.WHATSAPP_VERIFY_TOKEN, appSecret: process.env.WHATSAPP_APP_SECRET });
+  if (!result.success) throw new Error("Invalid WhatsApp configuration");
+  return result.data;
+}

@@ -28,3 +28,9 @@ export async function pingDatabase() {
   const client = await connection;
   await client.db(database).command({ ping: 1 });
 }
+
+export async function getDatabase() {
+  const { uri, database } = readMongoConfig();
+  connection ??= connect(uri).catch((error: unknown) => { connection = undefined; throw error; });
+  return (await connection).db(database);
+}
